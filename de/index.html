@@ -38,7 +38,6 @@
     </a>
     <nav class="nav" aria-label="Hauptmenü">
       <a href="speisekarte.html">Speisekarte</a>
-      <a href="#rolunk">Das Haus</a>
       <a href="#terasz">Terrasse</a>
       <a href="#kapcsolat">Kontakt</a>
     </nav>
@@ -57,7 +56,6 @@
 <div class="mobile-menu" id="mobile-menu">
   <ul>
     <li><a href="speisekarte.html">Speisekarte</a></li>
-    <li><a href="#rolunk">Das Haus</a></li>
     <li><a href="#terasz">Terrasse</a></li>
     <li><a href="#kapcsolat">Kontakt</a></li>
   </ul>
@@ -78,10 +76,9 @@
       <h1>Ein Tisch an der Theiß.</h1>
       <div class="hero__side">
         <p>Das Fehér Amúr ist ein ungarisches Fischrestaurant in Poroszló, an der Theißbrücke. Halászlé-Fischsuppe, ganze gebratene Fische und 130 weitere Gerichte.</p>
-        <div class="actions">
+        <div class="actions only-wide">
           <a class="btn" href="speisekarte.html">Speisekarte ansehen</a>
-          <a class="btn btn--line only-wide" href="tel:+36707722698" data-goto="#kapcsolat">Tischreservierung</a>
-          <a class="btn btn--line only-narrow" href="https://www.google.com/maps/dir/?api=1&amp;destination=Feh%C3%A9r%20Am%C3%BAr%20Hal%C3%A1szcs%C3%A1rda%2C%203388%20Poroszl%C3%B3%2C%20K%C3%BClter%C3%BClet%20%E2%80%93%20Tisza%20h%C3%ADd" target="_blank" rel="noopener">Route</a>
+          <a class="btn btn--line" href="tel:+36707722698" data-goto="#kapcsolat">Tischreservierung</a>
         </div>
       </div>
     </div>
@@ -95,134 +92,49 @@
     </div>
   </section>
 
-  <section class="fishes wrap" id="specialitasok">
+  <section class="mindex wrap" id="etlap">
+    <header>
+      <h2>Die Speisekarte</h2>
+      <p>141 Positionen mit Preisen und Allergenen.</p>
+      <form class="mindex__search" action="speisekarte.html" method="get" role="search">
+        <label class="visually-hidden" for="q">In der Speisekarte suchen</label>
+        <input id="q" name="q" type="search" placeholder="Gericht suchen…" autocomplete="off">
+        <button class="btn" type="submit">Suchen</button>
+      </form>
+    </header>
     <div>
-      <h2>Halászlé, unsere Fischsuppe</h2>
-      <p class="lead">Aus Karpfen, aus Wels oder gemischt. Nach „Korhely“-Art kommt sie mit Sauerrahm, Senf und Zitrone.</p>
-      <ul class="plist">
-          <li><span class="plist__name leader">Karpfensuppe</span><span class="plist__price">3990 Ft</span></li>
-          <li><span class="plist__name leader">Fischsuppe vom Wels</span><span class="plist__price">4390 Ft</span></li>
-          <li><span class="plist__name leader">Fischsuppe aus verschiedenen Fischen</span><span class="plist__price">4190 Ft</span></li>
-          <li><span class="plist__name leader">Saure Fischsuppe (gemischt)</span><span class="plist__price">4290 Ft</span><small>Sauerrahm, Senf, Zitrone</small></li>
-          <li><span class="plist__name leader">Fischbrühe (ohne Fisch)</span><span class="plist__price">3290 Ft</span></li>
-        </ul>
-      <a class="tlink" href="speisekarte.html#levesek">Alle 15 Suppen</a>
-    </div>
-    <div>
-      <h2>Wels, Zander, Karpfen</h2>
-      <p class="lead">Paniert, vom Rost, im Bierteig oder als Paprikasch mit Topfenfleckerln. Zu zweit empfiehlt sich die Fischplatte.</p>
-      <ul class="plist">
-          <li><span class="plist__name leader">Welspaprikasch mit Topfenfleckerl</span><span class="plist__price">5290 Ft</span></li>
-          <li><span class="plist__name leader">Welsfilet „Bakonyer Art“ mit Nockerln</span><span class="plist__price">5490 Ft</span></li>
-          <li><span class="plist__name leader">Zanderfilet „Orly-Art“ mit gemischter Beilage</span><span class="plist__price">5490 Ft</span><small>im Bierteig</small></li>
-          <li><span class="plist__name leader">Zanderfilet vom Rost mit Risibisi</span><span class="plist__price">5490 Ft</span></li>
-          <li><span class="plist__name leader">Panierter Karpfen mit Pommes frites</span><span class="plist__price">4290 Ft</span></li>
-        </ul>
-      <a class="tlink" href="speisekarte.html#halbol">Alle 12 Fischgerichte</a>
-    </div>
-  </section>
-
-  <section class="whole">
-    <div class="wrap whole__inner">
-      <header>
-        <h2>Ganze gebratene Fische</h2>
-        <p class="lead">Nach Gewicht, Preis je 10 Gramm (dkg).</p>
-      </header>
-      <ul class="plist">
-          <li><span class="plist__name leader">Zander</span><span class="plist__price">160 Ft/dkg</span></li>
-          <li><span class="plist__name leader">Sterlet</span><span class="plist__price">180 Ft/dkg</span></li>
-          <li><span class="plist__name leader">Seehecht</span><span class="plist__price">90 Ft/dkg</span></li>
-          <li><span class="plist__name leader">Weißfisch</span><span class="plist__price">80 Ft/dkg</span></li>
-        </ul>
-    </div>
-  </section>
-
-  <section class="classics wrap">
-    <figure>
-      <div class="reveal-img"><img src="../img/kacsacomb-818.webp" srcset="../img/kacsacomb-480.webp 480w, ../img/kacsacomb-818.webp 818w" sizes="(min-width: 900px) 34vw, (max-width: 699px) 66vw, 100vw" width="818" height="780" alt="Konfierte Entenkeule mit Zwiebel-Kartoffelstampf und Rotkohl auf schwarzem Teller" loading="lazy" decoding="async"></div>
-      <figcaption>Konfierte Entenkeule, 4990 Ft</figcaption>
-    </figure>
-    <div>
-      <h2>Wenn es kein Fisch sein soll</h2>
-      <p class="lead">Auf der Karte stehen auch Gulasch, frisch zubereitete Fleischgerichte, Vegetarisches und Desserts.</p>
-      <ul class="plist">
-          <li><span class="plist__name leader">Gulaschsuppe</span><span class="plist__price">2990 Ft</span></li>
-          <li><span class="plist__name leader">Schafsgulasch mit Kartoffelnockerln und Schafskäse</span><span class="plist__price">4490 Ft</span></li>
-          <li><span class="plist__name leader">Schweinshaxe nach „Bäckersfrau-Art“</span><span class="plist__price">4690 Ft</span></li>
-          <li><span class="plist__name leader">Panierter Camembert mit Preiselbeeren</span><span class="plist__price">3990 Ft</span></li>
-          <li><span class="plist__name leader">Topfenknödel</span><span class="plist__price">3790 Ft</span></li>
-        </ul>
-      <a class="tlink" href="speisekarte.html">Ganze Speisekarte</a>
-    </div>
-  </section>
-
-  <section class="mindex" id="etlap">
-    <div class="wrap mindex__grid">
-      <header>
-        <h2>Die Speisekarte</h2>
-        <p>141 Positionen mit Preisen und Allergenen.</p>
-        <form class="mindex__search" action="speisekarte.html" method="get" role="search">
-          <label class="visually-hidden" for="q">In der Speisekarte suchen</label>
-          <input id="q" name="q" type="search" placeholder="Gericht suchen…" autocomplete="off">
-          <button class="btn" type="submit">Suchen</button>
-        </form>
-        <p class="mindex__links"><a class="tlink" href="speisekarte.html">Ganze Speisekarte</a>
-          <a class="tlink" href="../etlap.pdf" target="_blank" rel="noopener">Speisekarte als PDF</a></p>
-      </header>
-      <div>
-        <h3>Speisen</h3>
-        <ul class="mindex__food">
-          <li><a href="speisekarte.html#eloetelek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3V2" /><path d="m15.4 17.4 3.2-2.8a2 2 0 1 1 2.8 2.9l-3.6 3.3c-.7.8-1.7 1.2-2.8 1.2h-4c-1.1 0-2.1-.4-2.8-1.2l-1.302-1.464A1 1 0 0 0 6.151 19H5" /><path d="M2 14h12a2 2 0 0 1 0 4h-2" /><path d="M4 10h16" /><path d="M5 10a7 7 0 0 1 14 0" /><path d="M5 14v6a1 1 0 0 1-1 1H2" /></svg><span class="leader">Vorspeisen</span><span class="mindex__n">2990–6690 Ft</span></a></li>
-          <li><a href="speisekarte.html#levesek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z" /><path d="M7 21h10" /><path d="M19.5 12 22 6" /><path d="M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62" /><path d="M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62" /><path d="M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62" /></svg><span class="leader">Suppen</span><span class="mindex__n">1390–4390 Ft</span></a></li>
-          <li><a href="speisekarte.html#halbol"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z" /><path d="M18 12v.5" /><path d="M16 17.93a9.77 9.77 0 0 1 0-11.86" /><path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" /><path d="M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" /><path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" /></svg><span class="leader">Fischgerichte</span><span class="mindex__n">4290–11 890 Ft</span></a></li>
-          <li><a href="speisekarte.html#egeszben"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 16s9-15 20-4C11 23 2 8 2 8" /></svg><span class="leader">Ganze Fische</span><span class="mindex__n">80–180 Ft/dkg</span></a></li>
-          <li><a href="speisekarte.html#konyhafonok"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z" /><path d="M6 17h12" /></svg><span class="leader">Empfehlung des Küchenchefs</span><span class="mindex__n">3990–16 490 Ft</span></a></li>
-          <li><a href="speisekarte.html#frissensultek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg><span class="leader">Frisch zubereitete Gerichte</span><span class="mindex__n">3890–10 890 Ft</span></a></li>
-          <li><a href="speisekarte.html#keszetelek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12h20" /><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /><path d="m4 8 16-4" /><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8" /></svg><span class="leader">Fertige Speisen</span><span class="mindex__n">3690–4890 Ft</span></a></li>
-          <li><a href="speisekarte.html#husmentes"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /><path d="M5 21h14" /></svg><span class="leader">Vegetarische Gerichte</span><span class="mindex__n">3450–3990 Ft</span></a></li>
-          <li><a href="speisekarte.html#tesztak"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 22 16 8" /><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4" /><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /><path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /><path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /></svg><span class="leader">Mehlspeisen</span><span class="mindex__n">2990 Ft</span></a></li>
-          <li><a href="speisekarte.html#salatak"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 21h10" /><path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z" /><path d="M11.38 12a2.4 2.4 0 0 1-.4-4.77 2.4 2.4 0 0 1 3.2-2.77 2.4 2.4 0 0 1 3.47-.63 2.4 2.4 0 0 1 3.37 3.37 2.4 2.4 0 0 1-1.1 3.7 2.51 2.51 0 0 1 .03 1.1" /><path d="m13 12 4-4" /><path d="M10.9 7.25A3.99 3.99 0 0 0 4 10c0 .73.2 1.41.54 2" /></svg><span class="leader">Salate, Dressings</span><span class="mindex__n">690–2590 Ft</span></a></li>
-          <li><a href="speisekarte.html#koretek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 11h14l-1.4 8.3a2 2 0 0 1-2 1.7H8.4a2 2 0 0 1-2-1.7Z" /><path d="M6.4 15.2h11.2" /><path d="M9 11V5.6" /><path d="M12.4 11V3.6" /><path d="M15.8 11V6.4" /></svg><span class="leader">Beilagen</span><span class="mindex__n">750 Ft</span></a></li>
-          <li><a href="speisekarte.html#desszertek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 13H3" /><path d="M16 17H3" /><path d="m7.2 7.9-3.388 2.5A2 2 0 0 0 3 12.01V20a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-8.654c0-2-2.44-6.026-6.44-8.026a1 1 0 0 0-1.082.057L10.4 5.6" /><circle cx="9" cy="7" r="2" /></svg><span class="leader">Desserts</span><span class="mindex__n">1950–3790 Ft</span></a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Getränke</h3>
-        <ul class="mindex__drinks">
-          <li><a href="speisekarte.html#ital-1">Erfrischungsgetränke</a></li>
-          <li><a href="speisekarte.html#ital-2">Mineralwasser</a></li>
-          <li><a href="speisekarte.html#ital-3">Erfrischungsgetränke, Sirupe</a></li>
-          <li><a href="speisekarte.html#ital-4">Bier</a></li>
-          <li><a href="speisekarte.html#ital-5">Bier vom Fass</a></li>
-          <li><a href="speisekarte.html#ital-6">Kaffee, Tee</a></li>
-          <li><a href="speisekarte.html#ital-7">Flaschenweine</a></li>
-          <li><a href="speisekarte.html#ital-8">Gebrannte Spirituosen</a></li>
-          <li><a href="speisekarte.html#ital-9">Qualitäts-Spirituosen</a></li>
-          <li><a href="speisekarte.html#ital-10">Sekt, Aperitif</a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="house wrap" id="rolunk">
-    <div class="house__text">
-      <h2>Das Haus</h2>
-      <p>Unmittelbar am Ufer der lebendigen Theiß, bei Poroszló. Restaurant und Terrasse haben wir vor Kurzem renoviert. Herzlich willkommen in der Fehér Amúr Halászcsárda!</p>
-    </div>
-    <figure>
-      <div class="house__art art" role="img" aria-label="Fischer ziehen neben einem Boot ein Netz an Land; alter Stich"></div>
-      <figcaption>Stich aus unserer gedruckten Speisekarte</figcaption>
-    </figure>
-    <div class="house__terrace" id="terasz">
-      <h2>Die Terrasse am Wasser</h2>
-      <p>Unsere Terrasse ist geschlossen und beheizbar, mit Fliegengittern geschützt und liegt unmittelbar am Ufer der Theiß. Hier sitzt man das ganze Jahr über.</p>
-      <ul class="services">
-        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 2v15" /><path d="M7 22a4 4 0 0 1-4-4 1 1 0 0 1 1-1h16a1 1 0 0 1 1 1 4 4 0 0 1-4 4z" /><path d="M9.159 2.46a1 1 0 0 1 1.521-.193l9.977 8.98A1 1 0 0 1 20 13H4a1 1 0 0 1-.824-1.567z" /></svg><span>Bootsverleih</span></li>
-        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="16" cy="4" r="1" /><path d="m18 19 1-7-6 1" /><path d="m5 8 3-3 5.5 3-2.36 3.5" /><path d="M4.24 14.5a5 5 0 0 0 6.88 6" /><path d="M13.76 17.5a5 5 0 0 0-6.88-6" /></svg><span>Barrierefreier Zugang</span></li>
-        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /><path d="M15 12h.01" /><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /><path d="M9 12h.01" /></svg><span>Kinderhochstühle</span></li>
-        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><path d="M16 3.128a4 4 0 0 1 0 7.744" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><circle cx="9" cy="7" r="4" /></svg><span>Ermäßigung für Gruppen über 20 Personen</span></li>
+      <ul class="mindex__food">
+        <li><a href="speisekarte.html#eloetelek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3V2" /><path d="m15.4 17.4 3.2-2.8a2 2 0 1 1 2.8 2.9l-3.6 3.3c-.7.8-1.7 1.2-2.8 1.2h-4c-1.1 0-2.1-.4-2.8-1.2l-1.302-1.464A1 1 0 0 0 6.151 19H5" /><path d="M2 14h12a2 2 0 0 1 0 4h-2" /><path d="M4 10h16" /><path d="M5 10a7 7 0 0 1 14 0" /><path d="M5 14v6a1 1 0 0 1-1 1H2" /></svg><span class="leader">Vorspeisen</span><span class="mindex__n">2 990–6 690 Ft</span></a></li>
+        <li><a href="speisekarte.html#levesek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z" /><path d="M7 21h10" /><path d="M19.5 12 22 6" /><path d="M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62" /><path d="M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62" /><path d="M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62" /></svg><span class="leader">Suppen</span><span class="mindex__n">1 390–4 390 Ft</span></a></li>
+        <li><a href="speisekarte.html#halbol"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z" /><path d="M18 12v.5" /><path d="M16 17.93a9.77 9.77 0 0 1 0-11.86" /><path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" /><path d="M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" /><path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" /></svg><span class="leader">Fischgerichte</span><span class="mindex__n">4 290–11 890 Ft</span></a></li>
+        <li><a href="speisekarte.html#egeszben"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 16s9-15 20-4C11 23 2 8 2 8" /></svg><span class="leader">Ganze Fische</span><span class="mindex__n">80–180 Ft/dkg</span></a></li>
+        <li><a href="speisekarte.html#konyhafonok"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z" /><path d="M6 17h12" /></svg><span class="leader">Empfehlung des Küchenchefs</span><span class="mindex__n">3 990–16 490 Ft</span></a></li>
+        <li><a href="speisekarte.html#frissensultek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg><span class="leader">Frisch zubereitete Gerichte</span><span class="mindex__n">3 890–10 890 Ft</span></a></li>
+        <li><a href="speisekarte.html#keszetelek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12h20" /><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /><path d="m4 8 16-4" /><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8" /></svg><span class="leader">Fertige Speisen</span><span class="mindex__n">3 690–4 890 Ft</span></a></li>
+        <li><a href="speisekarte.html#husmentes"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /><path d="M5 21h14" /></svg><span class="leader">Vegetarische Gerichte</span><span class="mindex__n">3 450–3 990 Ft</span></a></li>
+        <li><a href="speisekarte.html#tesztak"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 22 16 8" /><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4" /><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /><path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /><path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /></svg><span class="leader">Mehlspeisen</span><span class="mindex__n">2 990 Ft</span></a></li>
+        <li><a href="speisekarte.html#salatak"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 21h10" /><path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z" /><path d="M11.38 12a2.4 2.4 0 0 1-.4-4.77 2.4 2.4 0 0 1 3.2-2.77 2.4 2.4 0 0 1 3.47-.63 2.4 2.4 0 0 1 3.37 3.37 2.4 2.4 0 0 1-1.1 3.7 2.51 2.51 0 0 1 .03 1.1" /><path d="m13 12 4-4" /><path d="M10.9 7.25A3.99 3.99 0 0 0 4 10c0 .73.2 1.41.54 2" /></svg><span class="leader">Salate, Dressings</span><span class="mindex__n">690–2 590 Ft</span></a></li>
+        <li><a href="speisekarte.html#koretek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 11h14l-1.4 8.3a2 2 0 0 1-2 1.7H8.4a2 2 0 0 1-2-1.7Z" /><path d="M6.4 15.2h11.2" /><path d="M9 11V5.6" /><path d="M12.4 11V3.6" /><path d="M15.8 11V6.4" /></svg><span class="leader">Beilagen</span><span class="mindex__n">750 Ft</span></a></li>
+        <li><a href="speisekarte.html#desszertek"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 13H3" /><path d="M16 17H3" /><path d="m7.2 7.9-3.388 2.5A2 2 0 0 0 3 12.01V20a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-8.654c0-2-2.44-6.026-6.44-8.026a1 1 0 0 0-1.082.057L10.4 5.6" /><circle cx="9" cy="7" r="2" /></svg><span class="leader">Desserts</span><span class="mindex__n">1 950–3 790 Ft</span></a></li>
+        <li><a href="speisekarte.html#italok"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 22h8" /><path d="M7 10h10" /><path d="M12 15v7" /><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5" /></svg><span class="leader">Getränke</span><span class="mindex__n">500–5 990 Ft</span></a></li>
       </ul>
+      <p class="mindex__links"><a class="btn" href="speisekarte.html">Ganze Speisekarte</a>
+        <a class="tlink" href="../etlap.pdf" target="_blank" rel="noopener">Speisekarte als PDF</a></p>
     </div>
+  </section>
+
+  <section class="house wrap" id="terasz">
+    <div id="rolunk">
+      <h2>Die Terrasse am Wasser</h2>
+      <p>Unmittelbar am Ufer der lebendigen Theiß, bei Poroszló. Restaurant und Terrasse haben wir vor Kurzem renoviert. Herzlich willkommen in der Fehér Amúr Halászcsárda!</p>
+      <p>Unsere Terrasse ist geschlossen und beheizbar, mit Fliegengittern geschützt und liegt unmittelbar am Ufer der Theiß. Hier sitzt man das ganze Jahr über.</p>
+    </div>
+    <ul class="services">
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 2v15" /><path d="M7 22a4 4 0 0 1-4-4 1 1 0 0 1 1-1h16a1 1 0 0 1 1 1 4 4 0 0 1-4 4z" /><path d="M9.159 2.46a1 1 0 0 1 1.521-.193l9.977 8.98A1 1 0 0 1 20 13H4a1 1 0 0 1-.824-1.567z" /></svg><span>Bootsverleih</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="16" cy="4" r="1" /><path d="m18 19 1-7-6 1" /><path d="m5 8 3-3 5.5 3-2.36 3.5" /><path d="M4.24 14.5a5 5 0 0 0 6.88 6" /><path d="M13.76 17.5a5 5 0 0 0-6.88-6" /></svg><span>Barrierefreier Zugang</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /><path d="M15 12h.01" /><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /><path d="M9 12h.01" /></svg><span>Kinderhochstühle</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><path d="M16 3.128a4 4 0 0 1 0 7.744" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><circle cx="9" cy="7" r="4" /></svg><span>Ermäßigung für Gruppen über 20 Personen</span></li>
+    </ul>
   </section>
 
   
@@ -235,20 +147,20 @@
         <div>
           <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg>Öffnungszeiten</h3>
           <table class="hours"><tbody>
-            <tr><th scope="row">Montag – Donnerstag</th><td>11:00 – 20:00</td></tr>
-            <tr><th scope="row">Freitag – Samstag</th><td>11:00 – 21:00</td></tr>
-            <tr><th scope="row">Sonntag</th><td>11:00 – 20:00</td></tr>
+            <tr><th scope="row">Montag – Donnerstag</th><td>11:00–20:00</td></tr>
+            <tr><th scope="row">Freitag – Samstag</th><td>11:00–21:00</td></tr>
+            <tr><th scope="row">Sonntag</th><td>11:00–20:00</td></tr>
           </tbody></table>
           <p>Ganzjährig geöffnet, täglich.</p>
           <div class="holiday" id="unnepi" data-from="2026-12-23" data-until="2027-01-02" hidden>
           <h3>Öffnungszeiten an den Feiertagen</h3>
           <table class="hours"><tbody>
-            <tr><th scope="row">24. Dezember</th><td>10:00 – 16:00</td></tr>
+            <tr><th scope="row">24. Dezember</th><td>10:00–16:00</td></tr>
             <tr><th scope="row">25. Dezember</th><td>Geschlossen</td></tr>
-            <tr><th scope="row">26.–30. Dezember</th><td>11:00 – 20:00</td></tr>
-            <tr><th scope="row">31. Dezember</th><td>11:00 – 15:00</td></tr>
+            <tr><th scope="row">26.–30. Dezember</th><td>11:00–20:00</td></tr>
+            <tr><th scope="row">31. Dezember</th><td>11:00–15:00</td></tr>
             <tr><th scope="row">1. Januar</th><td>Geschlossen</td></tr>
-            <tr><th scope="row">2. Januar</th><td>11:00 – 20:00</td></tr>
+            <tr><th scope="row">2. Januar</th><td>11:00–20:00</td></tr>
           </tbody></table>
         </div>
         </div>
@@ -289,7 +201,6 @@
     <nav aria-label="Seiten">
       <ul>
         <li><a href="speisekarte.html">Speisekarte</a></li>
-        <li><a href="#rolunk">Das Haus</a></li>
         <li><a href="#terasz">Terrasse</a></li>
         <li><a href="#kapcsolat">Kontakt</a></li>
       </ul>

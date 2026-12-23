@@ -38,7 +38,6 @@
     </a>
     <nav class="nav" aria-label="Hauptmenü">
       <a href="speisekarte.html" aria-current="page">Speisekarte</a>
-      <a href="index.html#rolunk">Das Haus</a>
       <a href="index.html#terasz">Terrasse</a>
       <a href="index.html#kapcsolat">Kontakt</a>
     </nav>
@@ -57,7 +56,6 @@
 <div class="mobile-menu" id="mobile-menu">
   <ul>
     <li><a href="speisekarte.html">Speisekarte</a></li>
-    <li><a href="index.html#rolunk">Das Haus</a></li>
     <li><a href="index.html#terasz">Terrasse</a></li>
     <li><a href="index.html#kapcsolat">Kontakt</a></li>
   </ul>
@@ -76,9 +74,9 @@
     <div class="wrap">
       <h1>Speisen und Getränke</h1>
       <div class="menu-head__info">
-        <p><span class="only-wide">141 Positionen laut der offiziellen Speisekarte des Hauses. Die unter den Gerichten angegebenen Zahlen kennzeichnen die Allergene. </span><a class="tlink" href="#allergenek">Allergenlegende</a></p>
+        <p>Die Zahlen unter den Gerichten sind Allergene. <a class="tlink" href="#allergenek">Legende</a></p>
         <p class="only-wide">Unter jedem Gericht steht sein ungarischer Name, wie auf der gedruckten Karte; die Preise sind in ungarischen Forint (Ft) angegeben.</p>
-        <p><a class="tlink" href="../etlap.pdf" target="_blank" rel="noopener">Speisekarte als PDF</a> <span class="muted">(715 kB)</span></p>
+        <p><a class="tlink" href="../etlap.pdf" target="_blank" rel="noopener">Speisekarte als PDF</a> <span class="muted">(408 kB)</span></p>
       </div>
     </div>
   </header>
@@ -90,15 +88,6 @@
         <input id="menu-search" type="search" enterkeyhint="search" placeholder="Suchen" autocomplete="off">
         <button class="search__clear" type="button" aria-label="Suche löschen" hidden>×</button>
       </div>
-      <label class="visually-hidden" for="menu-jump">Zum Kapitel springen</label>
-      <select class="menu-jump" id="menu-jump">
-        <optgroup label="Speisen">
-          <option value="eloetelek">Vorspeisen</option><option value="levesek">Suppen</option><option value="halbol">Fischgerichte</option><option value="egeszben">Ganze Fische</option><option value="konyhafonok">Empfehlung des Küchenchefs</option><option value="frissensultek">Frisch zubereitete Gerichte</option><option value="keszetelek">Fertige Speisen</option><option value="husmentes">Vegetarische Gerichte</option><option value="tesztak">Mehlspeisen</option><option value="salatak">Salate, Dressings</option><option value="koretek">Beilagen</option><option value="desszertek">Desserts</option>
-        </optgroup>
-        <optgroup label="Getränke">
-          <option value="ital-1">Erfrischungsgetränke</option><option value="ital-2">Mineralwasser</option><option value="ital-3">Erfrischungsgetränke, Sirupe</option><option value="ital-4">Bier</option><option value="ital-5">Bier vom Fass</option><option value="ital-6">Kaffee, Tee</option><option value="ital-7">Flaschenweine</option><option value="ital-8">Gebrannte Spirituosen</option><option value="ital-9">Qualitäts-Spirituosen</option><option value="ital-10">Sekt, Aperitif</option>
-        </optgroup>
-      </select>
       <p class="search-count" role="status" aria-live="polite" hidden></p>
       <nav class="cat-nav" aria-label="Kategorien der Speisekarte">
         <p>Speisen</p>
@@ -138,433 +127,433 @@
       </details>
 
       <section class="menu-cat" id="eloetelek">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-eloetelek"><span>Vorspeisen</span></button></h2>
+        <h2>Vorspeisen</h2>
         <div class="menu-cat__body" id="body-eloetelek">
         <ul class="dish-list">
           <li class="dish" data-dish="Kalte Fischrogencreme mit Toastbrot Hideg halikrakrém pirítóssal " data-a="1,3,4">
         <span class="dish__name leader">Kalte Fischrogencreme mit Toastbrot</span>
-        <span class="dish__price">3190 Ft</span>
+        <span class="dish__price">3 190 Ft</span>
         <span class="dish__hu" lang="hu">Hideg halikrakrém pirítóssal</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Frittierte Fischstückchen Haltepertő " data-a="1,4">
         <span class="dish__name leader">Frittierte Fischstückchen</span>
-        <span class="dish__price">3890 Ft</span>
+        <span class="dish__price">3 890 Ft</span>
         <span class="dish__hu" lang="hu">Haltepertő</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Geräucherte Welsstückchen mit Meerrettich-Kräuter-Sauce Füstölt harcsaszeletkék fűszeres torma öntettel " data-a="1,4,7">
         <span class="dish__name leader">Geräucherte Welsstückchen mit Meerrettich-Kräuter-Sauce</span>
-        <span class="dish__price">3690 Ft</span>
+        <span class="dish__price">3 690 Ft</span>
         <span class="dish__hu" lang="hu">Füstölt harcsaszeletkék fűszeres torma öntettel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 4, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 4, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Tatarisches Beefsteak Tatár beefsteak " data-a="1,4,7,10">
         <span class="dish__name leader">Tatarisches Beefsteak</span>
-        <span class="dish__price">6690 Ft</span>
+        <span class="dish__price">6 690 Ft</span>
         <span class="dish__hu" lang="hu">Tatár beefsteak</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse · Senf und daraus gewonnene Erzeugnisse">Allergene: 1, 4, 7, 10</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse · Senf und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 4, 7, 10</abbr></span>
       </li>
           <li class="dish" data-dish="„Hortobágyer“ Palatschinken mit Fleischfüllung Hortobágyi húsospalacsinta " data-a="1,3,7">
         <span class="dish__name leader">„Hortobágyer“ Palatschinken mit Fleischfüllung</span>
-        <span class="dish__price">2990 Ft</span>
+        <span class="dish__price">2 990 Ft</span>
         <span class="dish__hu" lang="hu">Hortobágyi húsospalacsinta</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="levesek">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-levesek"><span>Suppen</span><small>Fischsuppen und traditionelle Suppen</small></button></h2>
+        <h2>Suppen <small>Fischsuppen und traditionelle Suppen</small></h2>
         <div class="menu-cat__body" id="body-levesek">
         <ul class="dish-list">
           <li class="dish" data-dish="Fischinnereien-Suppe Halbelsőség Rogen, Milch" data-a="4">
         <span class="dish__name leader">Fischinnereien-Suppe</span>
-        <span class="dish__price">2190 Ft</span>
+        <span class="dish__price">2 190 Ft</span>
         <span class="dish__hu" lang="hu">Halbelsőség</span>
         <span class="dish__desc">Rogen, Milch</span>
-        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse">Allergene: 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>4</abbr></span>
       </li>
           <li class="dish" data-dish="Fischbrühe (ohne Fisch) Halászlé alap " data-a="4">
         <span class="dish__name leader">Fischbrühe (ohne Fisch)</span>
-        <span class="dish__price">3290 Ft</span>
+        <span class="dish__price">3 290 Ft</span>
         <span class="dish__hu" lang="hu">Halászlé alap</span>
-        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse">Allergene: 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>4</abbr></span>
       </li>
           <li class="dish" data-dish="Karpfensuppe Ponty halászlé " data-a="4">
         <span class="dish__name leader">Karpfensuppe</span>
-        <span class="dish__price">3990 Ft</span>
+        <span class="dish__price">3 990 Ft</span>
         <span class="dish__hu" lang="hu">Ponty halászlé</span>
-        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse">Allergene: 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>4</abbr></span>
       </li>
           <li class="dish" data-dish="Fischsuppe vom Wels Harcsa halászlé " data-a="4">
         <span class="dish__name leader">Fischsuppe vom Wels</span>
-        <span class="dish__price">4390 Ft</span>
+        <span class="dish__price">4 390 Ft</span>
         <span class="dish__hu" lang="hu">Harcsa halászlé</span>
-        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse">Allergene: 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>4</abbr></span>
       </li>
           <li class="dish" data-dish="Fischsuppe aus verschiedenen Fischen Vegyes halászlé " data-a="4">
         <span class="dish__name leader">Fischsuppe aus verschiedenen Fischen</span>
-        <span class="dish__price">4190 Ft</span>
+        <span class="dish__price">4 190 Ft</span>
         <span class="dish__hu" lang="hu">Vegyes halászlé</span>
-        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse">Allergene: 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>4</abbr></span>
       </li>
           <li class="dish" data-dish="Saure Fischsuppe (gemischt) Korhely halászlé (vegyes) Sauerrahm, Senf, Zitrone" data-a="4,7,10">
         <span class="dish__name leader">Saure Fischsuppe (gemischt)</span>
-        <span class="dish__price">4290 Ft</span>
+        <span class="dish__price">4 290 Ft</span>
         <span class="dish__hu" lang="hu">Korhely halászlé (vegyes)</span>
         <span class="dish__desc">Sauerrahm, Senf, Zitrone</span>
-        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse · Senf und daraus gewonnene Erzeugnisse">Allergene: 4, 7, 10</abbr></span>
+        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse · Senf und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>4, 7, 10</abbr></span>
       </li>
           <li class="dish" data-dish="Knochensuppe Csontleves " data-a="1,3,9">
         <span class="dish__name leader">Knochensuppe</span>
-        <span class="dish__price">1390 Ft</span>
+        <span class="dish__price">1 390 Ft</span>
         <span class="dish__hu" lang="hu">Csontleves</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 9</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 9</abbr></span>
       </li>
           <li class="dish" data-dish="Fleischbrühe Húsleves " data-a="1,3,9">
         <span class="dish__name leader">Fleischbrühe</span>
-        <span class="dish__price">1990 Ft</span>
+        <span class="dish__price">1 990 Ft</span>
         <span class="dish__hu" lang="hu">Húsleves</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 9</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 9</abbr></span>
       </li>
           <li class="dish" data-dish="Schweinerückensuppe Orjaleves " data-a="1,3,9">
         <span class="dish__name leader">Schweinerückensuppe</span>
-        <span class="dish__price">1990 Ft</span>
+        <span class="dish__price">1 990 Ft</span>
         <span class="dish__hu" lang="hu">Orjaleves</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 9</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 9</abbr></span>
       </li>
           <li class="dish" data-dish="Leberknödelsuppe Májgaluska leves " data-a="1,3,9">
         <span class="dish__name leader">Leberknödelsuppe</span>
-        <span class="dish__price">2590 Ft</span>
+        <span class="dish__price">2 590 Ft</span>
         <span class="dish__hu" lang="hu">Májgaluska leves</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 9</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 9</abbr></span>
       </li>
           <li class="dish" data-dish="„Palóc“-Suppe Palóc leves " data-a="1,7,9">
         <span class="dish__name leader">„Palóc“-Suppe</span>
-        <span class="dish__price">2890 Ft</span>
+        <span class="dish__price">2 890 Ft</span>
         <span class="dish__hu" lang="hu">Palóc leves</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Milch und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse">Allergene: 1, 7, 9</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Milch und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 7, 9</abbr></span>
       </li>
           <li class="dish" data-dish="Gulaschsuppe Gulyásleves " data-a="1,3,9">
         <span class="dish__name leader">Gulaschsuppe</span>
-        <span class="dish__price">2990 Ft</span>
+        <span class="dish__price">2 990 Ft</span>
         <span class="dish__hu" lang="hu">Gulyásleves</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 9</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Sellerie und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 9</abbr></span>
       </li>
           <li class="dish" data-dish="Bohnensuppe Bableves " data-a="1">
         <span class="dish__name leader">Bohnensuppe</span>
-        <span class="dish__price">2690 Ft</span>
+        <span class="dish__price">2 690 Ft</span>
         <span class="dish__hu" lang="hu">Bableves</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide">Allergene: 1</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide"><span class="visually-hidden">Allergene: </span>1</abbr></span>
       </li>
           <li class="dish" data-dish="Bohnengulasch Babgulyás " data-a="1">
         <span class="dish__name leader">Bohnengulasch</span>
-        <span class="dish__price">3290 Ft</span>
+        <span class="dish__price">3 290 Ft</span>
         <span class="dish__hu" lang="hu">Babgulyás</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide">Allergene: 1</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide"><span class="visually-hidden">Allergene: </span>1</abbr></span>
       </li>
           <li class="dish" data-dish="Kalte Obstsuppe Hideg gyümölcsleves saisonal" data-a="1,7">
         <span class="dish__name leader">Kalte Obstsuppe</span>
-        <span class="dish__price">2890 Ft</span>
+        <span class="dish__price">2 890 Ft</span>
         <span class="dish__hu" lang="hu">Hideg gyümölcsleves</span>
         <span class="dish__desc">saisonal</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 7</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="halbol">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-halbol"><span>Fischgerichte</span></button></h2>
+        <h2>Fischgerichte</h2>
         <div class="menu-cat__body" id="body-halbol">
         <ul class="dish-list">
           <li class="dish" data-dish="Panierter Karpfen mit Pommes frites Rántott ponty hasábburgonyával " data-a="1,3,4">
         <span class="dish__name leader">Panierter Karpfen mit Pommes frites</span>
-        <span class="dish__price">4290 Ft</span>
+        <span class="dish__price">4 290 Ft</span>
         <span class="dish__hu" lang="hu">Rántott ponty hasábburgonyával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Welspaprikasch mit Topfenfleckerl Harcsapaprikás túróscsuszával " data-a="1,3,4,7">
         <span class="dish__name leader">Welspaprikasch mit Topfenfleckerl</span>
-        <span class="dish__price">5290 Ft</span>
+        <span class="dish__price">5 290 Ft</span>
         <span class="dish__hu" lang="hu">Harcsapaprikás túróscsuszával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Holzplatte nach „Angler-Art“ mit gemischter Beilage Horgász fatányéros vegyes körettel 1 Karpfen, 1 Wels, 1 Zander vom Rost, mit Knoblauch" data-a="1,4">
         <span class="dish__name leader">Holzplatte nach „Angler-Art“ mit gemischter Beilage</span>
-        <span class="dish__price">5890 Ft</span>
+        <span class="dish__price">5 890 Ft</span>
         <span class="dish__hu" lang="hu">Horgász fatányéros vegyes körettel</span>
         <span class="dish__desc">1 Karpfen, 1 Wels, 1 Zander vom Rost, mit Knoblauch</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Fischplatte mit gemischter Beilage (für 2 Personen) Haltál vegyes körettel (2 személyes) je 1 Wels paniert und vom Rost, je 1 Karpfen paniert und vom Rost, Zander Orly, Zander vom Rost, 1 Weißfisch" data-a="1,3,4">
         <span class="dish__name leader">Fischplatte mit gemischter Beilage (für 2 Personen)</span>
-        <span class="dish__price">11 890 Ft</span>
+        <span class="dish__price">11 890 Ft</span>
         <span class="dish__hu" lang="hu">Haltál vegyes körettel (2 személyes)</span>
         <span class="dish__desc">je 1 Wels paniert und vom Rost, je 1 Karpfen paniert und vom Rost, Zander Orly, Zander vom Rost, 1 Weißfisch</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Leibspeise des Fischerjungen (Wels) mit Topfenfleckerl Halászlegény kedvence harcsából túróscsuszával Wels vom Rost in Sahnesauce mit Champignons, Knoblauch und Erbsen" data-a="1,3,4,7">
         <span class="dish__name leader">Leibspeise des Fischerjungen (Wels) mit Topfenfleckerl</span>
-        <span class="dish__price">5290 Ft</span>
+        <span class="dish__price">5 290 Ft</span>
         <span class="dish__hu" lang="hu">Halászlegény kedvence harcsából túróscsuszával</span>
         <span class="dish__desc">Wels vom Rost in Sahnesauce mit Champignons, Knoblauch und Erbsen</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Zanderfilet „Orly-Art“ mit gemischter Beilage Süllőfilé Orly módra vegyes körettel im Bierteig" data-a="1,3,4">
         <span class="dish__name leader">Zanderfilet „Orly-Art“ mit gemischter Beilage</span>
-        <span class="dish__price">5490 Ft</span>
+        <span class="dish__price">5 490 Ft</span>
         <span class="dish__hu" lang="hu">Süllőfilé Orly módra vegyes körettel</span>
         <span class="dish__desc">im Bierteig</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Zander nach „Angler-Art“ mit Kartoffel-Wedges Süllőfilé horgászi módra héjas burgonyagerezddel Zander vom Rost mit kalter Fischrogencreme" data-a="1,3,4">
         <span class="dish__name leader">Zander nach „Angler-Art“ mit Kartoffel-Wedges</span>
-        <span class="dish__price">5890 Ft</span>
+        <span class="dish__price">5 890 Ft</span>
         <span class="dish__hu" lang="hu">Süllőfilé horgászi módra héjas burgonyagerezddel</span>
         <span class="dish__desc">Zander vom Rost mit kalter Fischrogencreme</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Zanderfilet paniert mit Kartoffelscheiben Süllőfilé rántva karika burgonyával " data-a="1,3,4">
         <span class="dish__name leader">Zanderfilet paniert mit Kartoffelscheiben</span>
-        <span class="dish__price">5490 Ft</span>
+        <span class="dish__price">5 490 Ft</span>
         <span class="dish__hu" lang="hu">Süllőfilé rántva karika burgonyával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Zanderfilet vom Rost mit Risibisi Süllőfilé roston rizi-bizivel " data-a="1,4">
         <span class="dish__name leader">Zanderfilet vom Rost mit Risibisi</span>
-        <span class="dish__price">5490 Ft</span>
+        <span class="dish__price">5 490 Ft</span>
         <span class="dish__hu" lang="hu">Süllőfilé roston rizi-bizivel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Welsfilet paniert mit Kartoffelpüree Harcsafilé rántva burgonyapürével " data-a="1,3,4,7">
         <span class="dish__name leader">Welsfilet paniert mit Kartoffelpüree</span>
-        <span class="dish__price">5490 Ft</span>
+        <span class="dish__price">5 490 Ft</span>
         <span class="dish__hu" lang="hu">Harcsafilé rántva burgonyapürével</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Kräuterwelsfilet vom Rost mit Kartoffel-Wedges Fűszeres harcsafilé roston héjas burgonyagerezddel " data-a="4">
         <span class="dish__name leader">Kräuterwelsfilet vom Rost mit Kartoffel-Wedges</span>
-        <span class="dish__price">5490 Ft</span>
+        <span class="dish__price">5 490 Ft</span>
         <span class="dish__hu" lang="hu">Fűszeres harcsafilé roston héjas burgonyagerezddel</span>
-        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse">Allergene: 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>4</abbr></span>
       </li>
           <li class="dish" data-dish="Welsfilet „Bakonyer Art“ mit Nockerln Bakonyi harcsafilé galuskával " data-a="1,3,4,7">
         <span class="dish__name leader">Welsfilet „Bakonyer Art“ mit Nockerln</span>
-        <span class="dish__price">5490 Ft</span>
+        <span class="dish__price">5 490 Ft</span>
         <span class="dish__hu" lang="hu">Bakonyi harcsafilé galuskával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 4, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 4, 7</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="egeszben">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-egeszben"><span>Ganze Fische</span><small>nach Gewicht</small></button></h2>
+        <h2>Ganze Fische <small>nach Gewicht</small></h2>
         <div class="menu-cat__body" id="body-egeszben">
         <ul class="dish-list">
           <li class="dish" data-dish="Zander Süllő " data-a="1,4">
         <span class="dish__name leader">Zander</span>
         <span class="dish__price">160 Ft/dkg<small>16 000 Ft/kg</small></span>
         <span class="dish__hu" lang="hu">Süllő</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Sterlet Kecsege " data-a="1,4">
         <span class="dish__name leader">Sterlet</span>
         <span class="dish__price">180 Ft/dkg<small>18 000 Ft/kg</small></span>
         <span class="dish__hu" lang="hu">Kecsege</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Seehecht Hekk " data-a="1,4">
         <span class="dish__name leader">Seehecht</span>
         <span class="dish__price">90 Ft/dkg<small>9 000 Ft/kg</small></span>
         <span class="dish__hu" lang="hu">Hekk</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 4</abbr></span>
       </li>
           <li class="dish" data-dish="Weißfisch Keszeg " data-a="1,4">
         <span class="dish__name leader">Weißfisch</span>
         <span class="dish__price">80 Ft/dkg<small>8 000 Ft/kg</small></span>
         <span class="dish__hu" lang="hu">Keszeg</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse">Allergene: 1, 4</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Fische und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 4</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="konyhafonok">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-konyhafonok"><span>Empfehlung des Küchenchefs</span></button></h2>
+        <h2>Empfehlung des Küchenchefs</h2>
         <div class="menu-cat__body" id="body-konyhafonok">
         <ul class="dish-list">
           <li class="dish" data-dish="Froschschenkel paniert mit Kartoffelpüree Rántott békacomb burgonyapürével " data-a="1,3,7">
         <span class="dish__name leader">Froschschenkel paniert mit Kartoffelpüree</span>
-        <span class="dish__price">4690 Ft</span>
+        <span class="dish__price">4 690 Ft</span>
         <span class="dish__hu" lang="hu">Rántott békacomb burgonyapürével</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Gänseleber vom Rost mit Pommes frites und roten Zwiebeln Libamáj roston hasábburgonyával, lilahagymával " data-a="1">
         <span class="dish__name leader">Gänseleber vom Rost mit Pommes frites und roten Zwiebeln</span>
-        <span class="dish__price">16 490 Ft</span>
+        <span class="dish__price">16 490 Ft</span>
         <span class="dish__hu" lang="hu">Libamáj roston hasábburgonyával, lilahagymával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide">Allergene: 1</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide"><span class="visually-hidden">Allergene: </span>1</abbr></span>
       </li>
           <li class="dish" data-dish="Zigeunerbraten mit gemischter Beilage Cigánypecsenye vegyes körettel " data-a="1,10">
         <span class="dish__name leader">Zigeunerbraten mit gemischter Beilage</span>
-        <span class="dish__price">3990 Ft</span>
+        <span class="dish__price">3 990 Ft</span>
         <span class="dish__hu" lang="hu">Cigánypecsenye vegyes körettel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Senf und daraus gewonnene Erzeugnisse">Allergene: 1, 10</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Senf und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 10</abbr></span>
       </li>
           <li class="dish" data-dish="Brassóer Pfefferfleisch Brassói aprópecsenye ">
         <span class="dish__name leader">Brassóer Pfefferfleisch</span>
-        <span class="dish__price">4190 Ft</span>
+        <span class="dish__price">4 190 Ft</span>
         <span class="dish__hu" lang="hu">Brassói aprópecsenye</span>
       </li>
           <li class="dish" data-dish="Hirnrose paniert mit Pommes frites Velőrózsa rántva hasábburgonyával " data-a="1,3">
         <span class="dish__name leader">Hirnrose paniert mit Pommes frites</span>
-        <span class="dish__price">3990 Ft</span>
+        <span class="dish__price">3 990 Ft</span>
         <span class="dish__hu" lang="hu">Velőrózsa rántva hasábburgonyával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse">Allergene: 1, 3</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3</abbr></span>
       </li>
           <li class="dish" data-dish="Schweineschnitzel „Bakonyer Art“ mit Nockerl Bakonyi sertésszelet galuskával " data-a="1,3,7">
         <span class="dish__name leader">Schweineschnitzel „Bakonyer Art“ mit Nockerl</span>
-        <span class="dish__price">4490 Ft</span>
+        <span class="dish__price">4 490 Ft</span>
         <span class="dish__hu" lang="hu">Bakonyi sertésszelet galuskával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Tschardaplatte mit gemischter Beilage (für 2 Personen) Csárdatál (2 személyes) vegyes körettel 2 Wiener Schnitzel, 2 Zigeunerbraten, 3 panierte Käse, panierte Champignons" data-a="1,3">
         <span class="dish__name leader">Tschardaplatte mit gemischter Beilage (für 2 Personen)</span>
-        <span class="dish__price">11 890 Ft</span>
+        <span class="dish__price">11 890 Ft</span>
         <span class="dish__hu" lang="hu">Csárdatál (2 személyes) vegyes körettel</span>
         <span class="dish__desc">2 Wiener Schnitzel, 2 Zigeunerbraten, 3 panierte Käse, panierte Champignons</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse">Allergene: 1, 3</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3</abbr></span>
       </li>
           <li class="dish" data-dish="Gemischte Fleischholzplatte mit gemischter Beilage Vegyes fatányéros vegyes körettel 1 Wiener Schnitzel, 1 Zigeunerbraten, 1 Hähnchenbrust vom Rost" data-a="1,3">
         <span class="dish__name leader">Gemischte Fleischholzplatte mit gemischter Beilage</span>
-        <span class="dish__price">4890 Ft</span>
+        <span class="dish__price">4 890 Ft</span>
         <span class="dish__hu" lang="hu">Vegyes fatányéros vegyes körettel</span>
         <span class="dish__desc">1 Wiener Schnitzel, 1 Zigeunerbraten, 1 Hähnchenbrust vom Rost</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse">Allergene: 1, 3</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="frissensultek">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-frissensultek"><span>Frisch zubereitete Gerichte</span></button></h2>
+        <h2>Frisch zubereitete Gerichte</h2>
         <div class="menu-cat__body" id="body-frissensultek">
         <ul class="dish-list">
           <li class="dish" data-dish="Schweinemedaillons mit Champignon-Cremesauce und Reis Tejszínes gombás szűz rizzsel " data-a="1,3,7">
         <span class="dish__name leader">Schweinemedaillons mit Champignon-Cremesauce und Reis</span>
-        <span class="dish__price">4450 Ft</span>
+        <span class="dish__price">4 450 Ft</span>
         <span class="dish__hu" lang="hu">Tejszínes gombás szűz rizzsel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Wiener Schnitzel mit Pommes frites Rántott sertésszelet hasábburgonyával " data-a="1,3">
         <span class="dish__name leader">Wiener Schnitzel mit Pommes frites</span>
-        <span class="dish__price">3890 Ft</span>
+        <span class="dish__price">3 890 Ft</span>
         <span class="dish__hu" lang="hu">Rántott sertésszelet hasábburgonyával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse">Allergene: 1, 3</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3</abbr></span>
       </li>
           <li class="dish" data-dish="Schweinekotelett „Bolognese“ Bolognai sertésborda " data-a="1,3,7">
         <span class="dish__name leader">Schweinekotelett „Bolognese“</span>
-        <span class="dish__price">3890 Ft</span>
+        <span class="dish__price">3 890 Ft</span>
         <span class="dish__hu" lang="hu">Bolognai sertésborda</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Schweinshaxe nach „Bäckersfrau-Art“ Csülök Pékné módra ">
         <span class="dish__name leader">Schweinshaxe nach „Bäckersfrau-Art“</span>
-        <span class="dish__price">4690 Ft</span>
+        <span class="dish__price">4 690 Ft</span>
         <span class="dish__hu" lang="hu">Csülök Pékné módra</span>
       </li>
           <li class="dish" data-dish="Konfierte Entenkeule Konfitált kacsacomb Zwiebel-Kartoffelpüree, geschmorter Rotkohl">
         <span class="dish__name leader">Konfierte Entenkeule</span>
-        <span class="dish__price">4990 Ft</span>
+        <span class="dish__price">4 990 Ft</span>
         <span class="dish__hu" lang="hu">Konfitált kacsacomb</span>
         <span class="dish__desc">Zwiebel-Kartoffelpüree, geschmorter Rotkohl</span>
       </li>
           <li class="dish" data-dish="Rinderfiletsteak mit Grünpfeffersauce und Kartoffelpüree Bélszín steak zöldbors mártással, burgonyapürével ">
         <span class="dish__name leader">Rinderfiletsteak mit Grünpfeffersauce und Kartoffelpüree</span>
-        <span class="dish__price">10 890 Ft</span>
+        <span class="dish__price">10 890 Ft</span>
         <span class="dish__hu" lang="hu">Bélszín steak zöldbors mártással, burgonyapürével</span>
       </li>
           <li class="dish" data-dish="Schweinekotelett mit Käse gefüllt und gemischter Beilage Sajttal töltött borda vegyes körettel " data-a="1,3,7">
         <span class="dish__name leader">Schweinekotelett mit Käse gefüllt und gemischter Beilage</span>
-        <span class="dish__price">4190 Ft</span>
+        <span class="dish__price">4 190 Ft</span>
         <span class="dish__hu" lang="hu">Sajttal töltött borda vegyes körettel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Schweineschnitzel gefüllt mit Käse und Schinken, mit gemischter Beilage Sajttal-sonkával töltött sertésszelet vegyes körettel " data-a="1,3,7">
         <span class="dish__name leader">Schweineschnitzel gefüllt mit Käse und Schinken, mit gemischter Beilage</span>
-        <span class="dish__price">4390 Ft</span>
+        <span class="dish__price">4 390 Ft</span>
         <span class="dish__hu" lang="hu">Sajttal-sonkával töltött sertésszelet vegyes körettel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Hühnerbrust Kiew mit gemischter Beilage Kijevi csirkemell vegyes körettel würzige Frischkäsefüllung" data-a="1,3,7">
         <span class="dish__name leader">Hühnerbrust Kiew mit gemischter Beilage</span>
-        <span class="dish__price">4490 Ft</span>
+        <span class="dish__price">4 490 Ft</span>
         <span class="dish__hu" lang="hu">Kijevi csirkemell vegyes körettel</span>
         <span class="dish__desc">würzige Frischkäsefüllung</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Schweinekotelett mit Hirn gefüllt, dazu Pommes frites Velővel töltött borda hasábburgonyával " data-a="1,3">
         <span class="dish__name leader">Schweinekotelett mit Hirn gefüllt, dazu Pommes frites</span>
-        <span class="dish__price">4290 Ft</span>
+        <span class="dish__price">4 290 Ft</span>
         <span class="dish__hu" lang="hu">Velővel töltött borda hasábburgonyával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse">Allergene: 1, 3</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3</abbr></span>
       </li>
           <li class="dish" data-dish="Mit Käse gefüllte Hähnchenbrust mit gemischter Beilage Sajttal töltött csirkemell vegyes körettel " data-a="1,3,7">
         <span class="dish__name leader">Mit Käse gefüllte Hähnchenbrust mit gemischter Beilage</span>
-        <span class="dish__price">4590 Ft</span>
+        <span class="dish__price">4 590 Ft</span>
         <span class="dish__hu" lang="hu">Sajttal töltött csirkemell vegyes körettel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Hähnchenbruststreifen mit Champignon-Cremesauce und gemischter Beilage Tejszínes gombás csirkemellcsíkok vegyes körettel " data-a="1,7">
         <span class="dish__name leader">Hähnchenbruststreifen mit Champignon-Cremesauce und gemischter Beilage</span>
-        <span class="dish__price">4290 Ft</span>
+        <span class="dish__price">4 290 Ft</span>
         <span class="dish__hu" lang="hu">Tejszínes gombás csirkemellcsíkok vegyes körettel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Hühnerbrust vom Rost nach „mediterraner Art“ auf Salatbett Mediterrán csirkemell roston saláta ágyon " data-a="10">
         <span class="dish__name leader">Hühnerbrust vom Rost nach „mediterraner Art“ auf Salatbett</span>
-        <span class="dish__price">4290 Ft</span>
+        <span class="dish__price">4 290 Ft</span>
         <span class="dish__hu" lang="hu">Mediterrán csirkemell roston saláta ágyon</span>
-        <span class="dish__allergens"><abbr title="Senf und daraus gewonnene Erzeugnisse">Allergene: 10</abbr></span>
+        <span class="dish__allergens"><abbr title="Senf und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>10</abbr></span>
       </li>
           <li class="dish" data-dish="Hühnerschenkelfilet vom Rost mit Knoblauch und gemischter Beilage Fokhagymás csirkecombfilé roston vegyes körettel " data-a="1">
         <span class="dish__name leader">Hühnerschenkelfilet vom Rost mit Knoblauch und gemischter Beilage</span>
-        <span class="dish__price">3990 Ft</span>
+        <span class="dish__price">3 990 Ft</span>
         <span class="dish__hu" lang="hu">Fokhagymás csirkecombfilé roston vegyes körettel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide">Allergene: 1</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide"><span class="visually-hidden">Allergene: </span>1</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="keszetelek">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-keszetelek"><span>Fertige Speisen</span></button></h2>
+        <h2>Fertige Speisen</h2>
         <div class="menu-cat__body" id="body-keszetelek">
         <ul class="dish-list">
           <li class="dish" data-dish="Schweinegulasch mit Nockerl Sertéspörkölt galuskával " data-a="1,3">
         <span class="dish__name leader">Schweinegulasch mit Nockerl</span>
-        <span class="dish__price">3690 Ft</span>
+        <span class="dish__price">3 690 Ft</span>
         <span class="dish__hu" lang="hu">Sertéspörkölt galuskával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse">Allergene: 1, 3</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3</abbr></span>
       </li>
           <li class="dish" data-dish="Schafsgulasch mit Kartoffelnockerln und Schafskäse Birkapörkölt juhtúrós sztrapacskával " data-a="1,3,7">
         <span class="dish__name leader">Schafsgulasch mit Kartoffelnockerln und Schafskäse</span>
-        <span class="dish__price">4490 Ft</span>
+        <span class="dish__price">4 490 Ft</span>
         <span class="dish__hu" lang="hu">Birkapörkölt juhtúrós sztrapacskával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Rinderbäckchengulasch mit Salzkartoffeln Marhapofapörkölt sósburgonyával ">
         <span class="dish__name leader">Rinderbäckchengulasch mit Salzkartoffeln</span>
-        <span class="dish__price">4890 Ft</span>
+        <span class="dish__price">4 890 Ft</span>
         <span class="dish__hu" lang="hu">Marhapofapörkölt sósburgonyával</span>
       </li>
           <li class="dish" data-dish="Kuttelgulasch mit Hirn und Salzkartoffeln Velős pacalpörkölt sósburgonyával ">
         <span class="dish__name leader">Kuttelgulasch mit Hirn und Salzkartoffeln</span>
-        <span class="dish__price">4390 Ft</span>
+        <span class="dish__price">4 390 Ft</span>
         <span class="dish__hu" lang="hu">Velős pacalpörkölt sósburgonyával</span>
       </li>
         </ul>
@@ -572,258 +561,258 @@
       </section>
 
       <section class="menu-cat" id="husmentes">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-husmentes"><span>Vegetarische Gerichte</span></button></h2>
+        <h2>Vegetarische Gerichte</h2>
         <div class="menu-cat__body" id="body-husmentes">
         <ul class="dish-list">
           <li class="dish" data-dish="Käse paniert mit Pommes frites Rántott sajt hasábburgonyával " data-a="1,3,7">
         <span class="dish__name leader">Käse paniert mit Pommes frites</span>
-        <span class="dish__price">3890 Ft</span>
+        <span class="dish__price">3 890 Ft</span>
         <span class="dish__hu" lang="hu">Rántott sajt hasábburgonyával</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Panierter Camembert mit Preiselbeeren Rántott camembert áfonyalekvárral " data-a="1,3,7">
         <span class="dish__name leader">Panierter Camembert mit Preiselbeeren</span>
-        <span class="dish__price">3990 Ft</span>
+        <span class="dish__price">3 990 Ft</span>
         <span class="dish__hu" lang="hu">Rántott camembert áfonyalekvárral</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Pilze paniert mit gedünstetem Gemüse Gombafejek rántva párolt zöldségekkel " data-a="1,3,7">
         <span class="dish__name leader">Pilze paniert mit gedünstetem Gemüse</span>
-        <span class="dish__price">3450 Ft</span>
+        <span class="dish__price">3 450 Ft</span>
         <span class="dish__hu" lang="hu">Gombafejek rántva párolt zöldségekkel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="tesztak">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-tesztak"><span>Mehlspeisen</span></button></h2>
+        <h2>Mehlspeisen</h2>
         <div class="menu-cat__body" id="body-tesztak">
         <ul class="dish-list">
           <li class="dish" data-dish="Topfenfleckerl mit Grammeln Túrós csusza " data-a="1,3,7">
         <span class="dish__name leader">Topfenfleckerl mit Grammeln</span>
-        <span class="dish__price">2990 Ft</span>
+        <span class="dish__price">2 990 Ft</span>
         <span class="dish__hu" lang="hu">Túrós csusza</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Spaghetti Bolognese Bolognai spagetti " data-a="1,3,7">
         <span class="dish__name leader">Spaghetti Bolognese</span>
-        <span class="dish__price">2990 Ft</span>
+        <span class="dish__price">2 990 Ft</span>
         <span class="dish__hu" lang="hu">Bolognai spagetti</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Kartoffelnockerl mit Schafskäse Juhtúrós sztrapacska " data-a="1,3,7">
         <span class="dish__name leader">Kartoffelnockerl mit Schafskäse</span>
-        <span class="dish__price">2990 Ft</span>
+        <span class="dish__price">2 990 Ft</span>
         <span class="dish__hu" lang="hu">Juhtúrós sztrapacska</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="salatak">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-salatak"><span>Salate, Dressings</span></button></h2>
+        <h2>Salate, Dressings</h2>
         <div class="menu-cat__body" id="body-salatak">
         <ul class="dish-list">
           <li class="dish" data-dish="Gurkensalat mit Rahm Tejfölös uborkasaláta " data-a="7">
         <span class="dish__name leader">Gurkensalat mit Rahm</span>
-        <span class="dish__price">1690 Ft</span>
+        <span class="dish__price">1 690 Ft</span>
         <span class="dish__hu" lang="hu">Tejfölös uborkasaláta</span>
-        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse">Allergene: 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>7</abbr></span>
       </li>
           <li class="dish" data-dish="Kleine Essiggurken Csemege uborka ">
         <span class="dish__name leader">Kleine Essiggurken</span>
-        <span class="dish__price">1490 Ft</span>
+        <span class="dish__price">1 490 Ft</span>
         <span class="dish__hu" lang="hu">Csemege uborka</span>
       </li>
           <li class="dish" data-dish="Frischer Krautsalat Friss káposztasaláta ">
         <span class="dish__name leader">Frischer Krautsalat</span>
-        <span class="dish__price">1690 Ft</span>
+        <span class="dish__price">1 690 Ft</span>
         <span class="dish__hu" lang="hu">Friss káposztasaláta</span>
       </li>
           <li class="dish" data-dish="Tomatensalat Paradicsom saláta ">
         <span class="dish__name leader">Tomatensalat</span>
-        <span class="dish__price">1890 Ft</span>
+        <span class="dish__price">1 890 Ft</span>
         <span class="dish__hu" lang="hu">Paradicsom saláta</span>
       </li>
           <li class="dish" data-dish="Apfelpaprika Almapaprika ">
         <span class="dish__name leader">Apfelpaprika</span>
-        <span class="dish__price">1590 Ft</span>
+        <span class="dish__price">1 590 Ft</span>
         <span class="dish__hu" lang="hu">Almapaprika</span>
       </li>
           <li class="dish" data-dish="Salzgurke Kovászos uborka saisonal">
         <span class="dish__name leader">Salzgurke</span>
-        <span class="dish__price">1990 Ft</span>
+        <span class="dish__price">1 990 Ft</span>
         <span class="dish__hu" lang="hu">Kovászos uborka</span>
         <span class="dish__desc">saisonal</span>
       </li>
           <li class="dish" data-dish="Gemischter Salat mit Dressing Friss kevertsaláta öntettel " data-a="7">
         <span class="dish__name leader">Gemischter Salat mit Dressing</span>
-        <span class="dish__price">2590 Ft</span>
+        <span class="dish__price">2 590 Ft</span>
         <span class="dish__hu" lang="hu">Friss kevertsaláta öntettel</span>
-        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse">Allergene: 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>7</abbr></span>
       </li>
           <li class="dish" data-dish="Sauce Tartare Tartár " data-a="7">
         <span class="dish__name leader">Sauce Tartare</span>
-        <span class="dish__price">690 Ft</span>
+        <span class="dish__price">690 Ft</span>
         <span class="dish__hu" lang="hu">Tartár</span>
-        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse">Allergene: 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>7</abbr></span>
       </li>
           <li class="dish" data-dish="Ketchup  ">
         <span class="dish__name leader">Ketchup</span>
-        <span class="dish__price">690 Ft</span>
+        <span class="dish__price">690 Ft</span>
       </li>
           <li class="dish" data-dish="Dill-Dressing Kapros öntet " data-a="7">
         <span class="dish__name leader">Dill-Dressing</span>
-        <span class="dish__price">690 Ft</span>
+        <span class="dish__price">690 Ft</span>
         <span class="dish__hu" lang="hu">Kapros öntet</span>
-        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse">Allergene: 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>7</abbr></span>
       </li>
           <li class="dish" data-dish="Meerrettich-Dressing Tormás öntet " data-a="4,7">
         <span class="dish__name leader">Meerrettich-Dressing</span>
-        <span class="dish__price">690 Ft</span>
+        <span class="dish__price">690 Ft</span>
         <span class="dish__hu" lang="hu">Tormás öntet</span>
-        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 4, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Fische und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>4, 7</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="koretek">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-koretek"><span>Beilagen</span></button></h2>
+        <h2>Beilagen</h2>
         <div class="menu-cat__body" id="body-koretek">
         <ul class="dish-list">
           <li class="dish" data-dish="Pommes frites Hasábburgonya ">
         <span class="dish__name leader">Pommes frites</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Hasábburgonya</span>
       </li>
           <li class="dish" data-dish="Süßkartoffel Édesburgonya ">
         <span class="dish__name leader">Süßkartoffel</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Édesburgonya</span>
       </li>
           <li class="dish" data-dish="Kartoffel-Wedges Héjas burgonyagerezd ">
         <span class="dish__name leader">Kartoffel-Wedges</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Héjas burgonyagerezd</span>
       </li>
           <li class="dish" data-dish="Petersilienkartoffeln Petrezselymes burgonya " data-a="7">
         <span class="dish__name leader">Petersilienkartoffeln</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Petrezselymes burgonya</span>
-        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse">Allergene: 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>7</abbr></span>
       </li>
           <li class="dish" data-dish="Kartoffelpüree Burgonyapüré " data-a="7">
         <span class="dish__name leader">Kartoffelpüree</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Burgonyapüré</span>
-        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse">Allergene: 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>7</abbr></span>
       </li>
           <li class="dish" data-dish="Reis Rizs ">
         <span class="dish__name leader">Reis</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Rizs</span>
       </li>
           <li class="dish" data-dish="Risibisi Rizi-bizi ">
         <span class="dish__name leader">Risibisi</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Rizi-bizi</span>
       </li>
           <li class="dish" data-dish="Nockerl Galuska " data-a="1,3">
         <span class="dish__name leader">Nockerl</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Galuska</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse">Allergene: 1, 3</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat" id="desszertek">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-desszertek"><span>Desserts</span></button></h2>
+        <h2>Desserts</h2>
         <div class="menu-cat__body" id="body-desszertek">
         <ul class="dish-list">
           <li class="dish" data-dish="Topfenpalatschinken mit Vanillesoße Túrós palacsinta vanília öntettel " data-a="1,3,7">
         <span class="dish__name leader">Topfenpalatschinken mit Vanillesoße</span>
-        <span class="dish__price">2950 Ft</span>
+        <span class="dish__price">2 950 Ft</span>
         <span class="dish__hu" lang="hu">Túrós palacsinta vanília öntettel</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Marmeladenpalatschinken Lekváros palacsinta " data-a="1,3,7">
         <span class="dish__name leader">Marmeladenpalatschinken</span>
-        <span class="dish__price">1950 Ft</span>
+        <span class="dish__price">1 950 Ft</span>
         <span class="dish__hu" lang="hu">Lekváros palacsinta</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Kakaopalatschinken Kakaós palacsinta " data-a="1,3,7">
         <span class="dish__name leader">Kakaopalatschinken</span>
-        <span class="dish__price">1950 Ft</span>
+        <span class="dish__price">1 950 Ft</span>
         <span class="dish__hu" lang="hu">Kakaós palacsinta</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Gundel-Palatschinken Gundel palacsinta " data-a="1,3,7,8">
         <span class="dish__name leader">Gundel-Palatschinken</span>
-        <span class="dish__price">2690 Ft</span>
+        <span class="dish__price">2 690 Ft</span>
         <span class="dish__hu" lang="hu">Gundel palacsinta</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse · Schalenfrüchte (Mandeln, Haselnüsse, Walnüsse, Cashewnüsse, Pekannüsse, Paranüsse, Pistazien, Macadamia) und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7, 8</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse · Schalenfrüchte (Mandeln, Haselnüsse, Walnüsse, Cashewnüsse, Pekannüsse, Paranüsse, Pistazien, Macadamia) und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7, 8</abbr></span>
       </li>
           <li class="dish" data-dish="Topfenknödel Túrógombóc " data-a="1,3,7">
         <span class="dish__name leader">Topfenknödel</span>
-        <span class="dish__price">3790 Ft</span>
+        <span class="dish__price">3 790 Ft</span>
         <span class="dish__hu" lang="hu">Túrógombóc</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
           <li class="dish" data-dish="Kastanienpüree Gesztenyepüré " data-a="7">
         <span class="dish__name leader">Kastanienpüree</span>
-        <span class="dish__price">2390 Ft</span>
+        <span class="dish__price">2 390 Ft</span>
         <span class="dish__hu" lang="hu">Gesztenyepüré</span>
-        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse">Allergene: 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>7</abbr></span>
       </li>
           <li class="dish" data-dish="Somlauer Nockerln Somlói galuska " data-a="1,3,7,8">
         <span class="dish__name leader">Somlauer Nockerln</span>
-        <span class="dish__price">3290 Ft</span>
+        <span class="dish__price">3 290 Ft</span>
         <span class="dish__hu" lang="hu">Somlói galuska</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse · Schalenfrüchte (Mandeln, Haselnüsse, Walnüsse, Cashewnüsse, Pekannüsse, Paranüsse, Pistazien, Macadamia) und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7, 8</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse · Schalenfrüchte (Mandeln, Haselnüsse, Walnüsse, Cashewnüsse, Pekannüsse, Paranüsse, Pistazien, Macadamia) und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7, 8</abbr></span>
       </li>
           <li class="dish" data-dish="Brownie  Vanilleeis, Soße" data-a="1,3,7">
         <span class="dish__name leader">Brownie</span>
-        <span class="dish__price">2990 Ft</span>
+        <span class="dish__price">2 990 Ft</span>
         <span class="dish__desc">Vanilleeis, Soße</span>
-        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse">Allergene: 1, 3, 7</abbr></span>
+        <span class="dish__allergens"><abbr title="Glutenhaltiges Getreide · Eier und daraus gewonnene Erzeugnisse · Milch und daraus gewonnene Erzeugnisse"><span class="visually-hidden">Allergene: </span>1, 3, 7</abbr></span>
       </li>
         </ul>
         </div>
       </section>
 
       <section class="menu-cat menu-cat--drinks" id="italok">
-        <h2><button class="menu-cat__toggle" type="button" aria-expanded="true" aria-controls="body-italok"><span>Getränke</span></button></h2>
+        <h2>Getränke</h2>
         <div class="menu-cat__body" id="body-italok">
         <div class="drink-groups"><div class="drink-group" id="ital-1">
           <h3>Erfrischungsgetränke <small>2,5 dl</small></h3>
           <ul class="dish-list">
             <li class="dish" data-dish="Pepsi Cola, zero  ">
         <span class="dish__name leader">Pepsi Cola, zero</span>
-        <span class="dish__price">780 Ft</span>
+        <span class="dish__price">780 Ft</span>
       </li>
             <li class="dish" data-dish="Schweppes Orange, Zitrus-Mix Schweppes narancs, citrus mix ">
         <span class="dish__name leader">Schweppes Orange, Zitrus-Mix</span>
-        <span class="dish__price">780 Ft</span>
+        <span class="dish__price">780 Ft</span>
         <span class="dish__hu" lang="hu">Schweppes narancs, citrus mix</span>
       </li>
             <li class="dish" data-dish="7UP zero  ">
         <span class="dish__name leader">7UP zero</span>
-        <span class="dish__price">780 Ft</span>
+        <span class="dish__price">780 Ft</span>
       </li>
             <li class="dish" data-dish="Schweppes Tonic  ">
         <span class="dish__name leader">Schweppes Tonic</span>
-        <span class="dish__price">780 Ft</span>
+        <span class="dish__price">780 Ft</span>
       </li>
             <li class="dish" data-dish="Canada Dry Ginger Ale Canada dry gyömbér ">
         <span class="dish__name leader">Canada Dry Ginger Ale</span>
-        <span class="dish__price">780 Ft</span>
+        <span class="dish__price">780 Ft</span>
         <span class="dish__hu" lang="hu">Canada dry gyömbér</span>
       </li>
           </ul>
@@ -833,12 +822,12 @@
           <ul class="dish-list">
             <li class="dish" data-dish="Szentkirályi (mit oder ohne Kohlensäure) 0,33 l Szentkirályi (savas, mentes) 0,33 l ">
         <span class="dish__name leader">Szentkirályi (mit oder ohne Kohlensäure) 0,33 l</span>
-        <span class="dish__price">780 Ft</span>
+        <span class="dish__price">780 Ft</span>
         <span class="dish__hu" lang="hu">Szentkirályi (savas, mentes) 0,33 l</span>
       </li>
             <li class="dish" data-dish="Szentkirályi (mit oder ohne Kohlensäure) 0,75 l Szentkirályi (savas, mentes) 0,75 l ">
         <span class="dish__name leader">Szentkirályi (mit oder ohne Kohlensäure) 0,75 l</span>
-        <span class="dish__price">1600 Ft</span>
+        <span class="dish__price">1 600 Ft</span>
         <span class="dish__hu" lang="hu">Szentkirályi (savas, mentes) 0,75 l</span>
       </li>
           </ul>
@@ -848,13 +837,13 @@
           <ul class="dish-list">
             <li class="dish" data-dish="Lipton Eistee Lipton Ice Tea Pfirsich, Zitrone">
         <span class="dish__name leader">Lipton Eistee</span>
-        <span class="dish__price">850 Ft</span>
+        <span class="dish__price">850 Ft</span>
         <span class="dish__hu" lang="hu">Lipton Ice Tea</span>
         <span class="dish__desc">Pfirsich, Zitrone</span>
       </li>
             <li class="dish" data-dish="Toma Saft Toma Erdbeere, Apfel, Pfirsich, Orange, Birne">
         <span class="dish__name leader">Toma Saft</span>
-        <span class="dish__price">850 Ft</span>
+        <span class="dish__price">850 Ft</span>
         <span class="dish__hu" lang="hu">Toma</span>
         <span class="dish__desc">Erdbeere, Apfel, Pfirsich, Orange, Birne</span>
       </li>
@@ -871,25 +860,25 @@
           <ul class="dish-list">
             <li class="dish" data-dish="Soproni 0,5 l  ">
         <span class="dish__name leader">Soproni 0,5 l</span>
-        <span class="dish__price">890 Ft</span>
+        <span class="dish__price">890 Ft</span>
       </li>
             <li class="dish" data-dish="Heineken 0,5 l  ">
         <span class="dish__name leader">Heineken 0,5 l</span>
-        <span class="dish__price">890 Ft</span>
+        <span class="dish__price">890 Ft</span>
       </li>
             <li class="dish" data-dish="Heineken (alkoholfrei) 0,33 l Heineken (alkoholmentes) 0,33 l ">
         <span class="dish__name leader">Heineken (alkoholfrei) 0,33 l</span>
-        <span class="dish__price">890 Ft</span>
+        <span class="dish__price">890 Ft</span>
         <span class="dish__hu" lang="hu">Heineken (alkoholmentes) 0,33 l</span>
       </li>
             <li class="dish" data-dish="Gösser Zitrone 0,33 l (alkoholfrei) Gösser Citrom 0,33 l (alkoholmentes) ">
         <span class="dish__name leader">Gösser Zitrone 0,33 l (alkoholfrei)</span>
-        <span class="dish__price">890 Ft</span>
+        <span class="dish__price">890 Ft</span>
         <span class="dish__hu" lang="hu">Gösser Citrom 0,33 l (alkoholmentes)</span>
       </li>
             <li class="dish" data-dish="Edelweiss  ">
         <span class="dish__name leader">Edelweiss</span>
-        <span class="dish__price">990 Ft</span>
+        <span class="dish__price">990 Ft</span>
       </li>
           </ul>
         </div>
@@ -916,22 +905,22 @@
           <ul class="dish-list">
             <li class="dish" data-dish="Espresso Eszpresszó ">
         <span class="dish__name leader">Espresso</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Eszpresszó</span>
       </li>
             <li class="dish" data-dish="Cappuccino Capuccino ">
         <span class="dish__name leader">Cappuccino</span>
-        <span class="dish__price">890 Ft</span>
+        <span class="dish__price">890 Ft</span>
         <span class="dish__hu" lang="hu">Capuccino</span>
       </li>
             <li class="dish" data-dish="Eiskaffee mit Vanilleeis Jeges kávé ">
         <span class="dish__name leader">Eiskaffee mit Vanilleeis</span>
-        <span class="dish__price">1950 Ft</span>
+        <span class="dish__price">1 950 Ft</span>
         <span class="dish__hu" lang="hu">Jeges kávé</span>
       </li>
             <li class="dish" data-dish="Tee Tea schwarz, grün, Früchte">
         <span class="dish__name leader">Tee</span>
-        <span class="dish__price">750 Ft</span>
+        <span class="dish__price">750 Ft</span>
         <span class="dish__hu" lang="hu">Tea</span>
         <span class="dish__desc">schwarz, grün, Früchte</span>
       </li>
@@ -942,20 +931,20 @@
           <ul class="dish-list">
             <li class="dish" data-dish="Egri Olaszrizling  ">
         <span class="dish__name leader">Egri Olaszrizling</span>
-        <span class="dish__price">500 Ft</span>
+        <span class="dish__price">500 Ft</span>
       </li>
             <li class="dish" data-dish="Egri muskotály  ">
         <span class="dish__name leader">Egri muskotály</span>
-        <span class="dish__price">500 Ft</span>
+        <span class="dish__price">500 Ft</span>
       </li>
             <li class="dish" data-dish="Ostorosi Merlot (süß) Ostorosi merlot (édes) ">
         <span class="dish__name leader">Ostorosi Merlot (süß)</span>
-        <span class="dish__price">500 Ft</span>
+        <span class="dish__price">500 Ft</span>
         <span class="dish__hu" lang="hu">Ostorosi merlot (édes)</span>
       </li>
             <li class="dish" data-dish="György villa  Chardonnay, Irsai, Rosé, Cabernet">
         <span class="dish__name leader">György villa</span>
-        <span class="dish__price">800 Ft</span>
+        <span class="dish__price">800 Ft</span>
         <span class="dish__desc">Chardonnay, Irsai, Rosé, Cabernet</span>
       </li>
           </ul>
@@ -965,20 +954,20 @@
           <ul class="dish-list">
             <li class="dish" data-dish="Williamsbirne (Zwack) Vilmoskörte (Zwack) ">
         <span class="dish__name leader">Williamsbirne (Zwack)</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
         <span class="dish__hu" lang="hu">Vilmoskörte (Zwack)</span>
       </li>
             <li class="dish" data-dish="Unicum  ">
         <span class="dish__name leader">Unicum</span>
-        <span class="dish__price">2200 Ft</span>
+        <span class="dish__price">2 200 Ft</span>
       </li>
             <li class="dish" data-dish="Unicum barista  ">
         <span class="dish__name leader">Unicum barista</span>
-        <span class="dish__price">2200 Ft</span>
+        <span class="dish__price">2 200 Ft</span>
       </li>
             <li class="dish" data-dish="Unicum Pflaume Unicum szilva ">
         <span class="dish__name leader">Unicum Pflaume</span>
-        <span class="dish__price">2200 Ft</span>
+        <span class="dish__price">2 200 Ft</span>
         <span class="dish__hu" lang="hu">Unicum szilva</span>
       </li>
           </ul>
@@ -988,47 +977,47 @@
           <ul class="dish-list">
             <li class="dish" data-dish="Jack Daniels  ">
         <span class="dish__name leader">Jack Daniels</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Ballantines whisky  ">
         <span class="dish__name leader">Ballantines whisky</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Jägermeister  ">
         <span class="dish__name leader">Jägermeister</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Metaxa  ">
         <span class="dish__name leader">Metaxa</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Finlandia vodka  ">
         <span class="dish__name leader">Finlandia vodka</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Gordon gin  ">
         <span class="dish__name leader">Gordon gin</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Bailey’s  ">
         <span class="dish__name leader">Bailey’s</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Bacardi  ">
         <span class="dish__name leader">Bacardi</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Tequila  ">
         <span class="dish__name leader">Tequila</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Portorico Rum  ">
         <span class="dish__name leader">Portorico Rum</span>
-        <span class="dish__price">1800 Ft</span>
+        <span class="dish__price">1 800 Ft</span>
       </li>
             <li class="dish" data-dish="Panyolai Schnaps Panyolai pálinka Quitte, Pflaume, Aprikose">
         <span class="dish__name leader">Panyolai Schnaps</span>
-        <span class="dish__price">3000 Ft</span>
+        <span class="dish__price">3 000 Ft</span>
         <span class="dish__hu" lang="hu">Panyolai pálinka</span>
         <span class="dish__desc">Quitte, Pflaume, Aprikose</span>
       </li>
@@ -1039,26 +1028,26 @@
           <ul class="dish-list">
             <li class="dish" data-dish="Törley Sekt Törley pezsgő ">
         <span class="dish__name leader">Törley Sekt</span>
-        <span class="dish__price">4500 Ft</span>
+        <span class="dish__price">4 500 Ft</span>
         <span class="dish__hu" lang="hu">Törley pezsgő</span>
       </li>
             <li class="dish" data-dish="Hungária Extra Dry  ">
         <span class="dish__name leader">Hungária Extra Dry</span>
-        <span class="dish__price">5990 Ft</span>
+        <span class="dish__price">5 990 Ft</span>
       </li>
             <li class="dish" data-dish="Kleine Flasche Sekt Kisüveges pezsgő ">
         <span class="dish__name leader">Kleine Flasche Sekt</span>
-        <span class="dish__price">1600 Ft</span>
+        <span class="dish__price">1 600 Ft</span>
         <span class="dish__hu" lang="hu">Kisüveges pezsgő</span>
       </li>
             <li class="dish" data-dish="Martini (bianco) 0,1 l Martini (bianco) 1 dl ">
         <span class="dish__name leader">Martini (bianco) 0,1 l</span>
-        <span class="dish__price">1900 Ft</span>
+        <span class="dish__price">1 900 Ft</span>
         <span class="dish__hu" lang="hu">Martini (bianco) 1 dl</span>
       </li>
             <li class="dish" data-dish="Aperol  ">
         <span class="dish__name leader">Aperol</span>
-        <span class="dish__price">2250 Ft</span>
+        <span class="dish__price">2 250 Ft</span>
       </li>
           </ul>
         </div></div>
@@ -1105,7 +1094,6 @@
     <nav aria-label="Seiten">
       <ul>
         <li><a href="speisekarte.html">Speisekarte</a></li>
-        <li><a href="index.html#rolunk">Das Haus</a></li>
         <li><a href="index.html#terasz">Terrasse</a></li>
         <li><a href="index.html#kapcsolat">Kontakt</a></li>
       </ul>

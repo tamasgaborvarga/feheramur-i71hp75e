@@ -330,6 +330,8 @@ var jumpSel = document.getElementById("menu-jump");
 var setCurrent = function (id) {
 catLinks.forEach(function (a) { a.removeAttribute("aria-current"); });
 if (linkFor[id]) linkFor[id].setAttribute("aria-current", "true");
+var nav = document.querySelector(".cat-nav");
+if (linkFor[id] && nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: linkFor[id].offsetLeft - 20, behavior: reduced ? "auto" : "smooth" });
 if (jumpSel && document.activeElement !== jumpSel && jumpSel.querySelector('option[value="' + id + '"]')) jumpSel.value = id;
 };
 var spy = new IntersectionObserver(
@@ -338,7 +340,7 @@ entries.forEach(function (entry) {
 if (entry.isIntersecting) setCurrent(entry.target.id);
 });
 },
-{ rootMargin: "-160px 0px -70% 0px" }
+{ rootMargin: "-140px 0px -70% 0px" }
 );
 document.querySelectorAll(".menu-cat").forEach(function (s) { spy.observe(s); });
 }
