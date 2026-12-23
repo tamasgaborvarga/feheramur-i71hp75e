@@ -62,7 +62,7 @@ document.addEventListener("keydown", function (e) {
 if (e.key === "Escape" && menuOpen) { setMenu(false); burger.focus(); }
 });
 }
-var revealables = document.querySelectorAll(".reveal, .reveal-img, .art");
+var revealables = document.querySelectorAll(".reveal-img, .art");
 if (revealables.length) {
 if (!("IntersectionObserver" in window)) {
 revealables.forEach(function (el) { el.classList.add("is-in"); });
@@ -296,15 +296,18 @@ function () { showToast(number); }
 var mapLoader = document.querySelector(".map__load");
 if (mapLoader) {
 mapLoader.addEventListener("click", function () {
-var wrap = mapLoader.closest(".map");
+var box = document.querySelector(".map");
 var frame = document.createElement("iframe");
 frame.src = mapLoader.dataset.mapSrc;
 frame.title = mapLoader.dataset.mapTitle;
-frame.loading = "lazy";
 frame.referrerPolicy = "no-referrer-when-downgrade";
 frame.allowFullscreen = true;
-wrap.appendChild(frame);
-wrap.classList.add("map--loaded");
+box.appendChild(frame);
+box.hidden = false;
+mapLoader.parentElement.hidden = true;
+box.tabIndex = -1;
+box.focus({ preventScroll: true });
+box.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
 });
 }
 var catLinks = document.querySelectorAll(".cat-nav a");

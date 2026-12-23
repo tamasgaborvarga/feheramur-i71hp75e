@@ -99,7 +99,7 @@
 
   <section class="feature feature--soup wrap" id="specialitasok">
     <figure class="feature__photo reveal-img"><img src="../img/bogracs-960.webp" srcset="../img/bogracs-480.webp 480w, ../img/bogracs-960.webp 960w" sizes="(min-width: 900px) 56vw, (max-width: 699px) 66vw, 100vw" width="960" height="700" alt="Fischsuppe in einem großen Kessel, darüber ein Holzlöffel" loading="lazy" decoding="async"></figure>
-    <div class="feature__text reveal">
+    <div class="feature__text">
       <h2>Halászlé, unsere Fischsuppe</h2>
       <p>Aus Karpfen, aus Wels oder gemischt. Nach „Korhely“-Art kommt sie mit Sauerrahm, Senf und Zitrone.</p>
       <ul class="plist">
@@ -118,7 +118,7 @@
       <div class="reveal-img"><img src="../img/haltal-1100.webp" srcset="../img/haltal-640.webp 640w, ../img/haltal-1100.webp 1100w, ../img/haltal-1600.webp 1600w, ../img/haltal-1880.webp 1880w" sizes="(min-width: 1500px) 1320px, (max-width: 699px) 66vw, 100vw" width="1880" height="1020" alt="Fischplatte mit panierten und gegrillten Fischen, Pommes frites, Reis und roten Zwiebeln" loading="lazy" decoding="async"></div>
       <figcaption class="wrap">Fischplatte mit gemischter Beilage (für 2 Personen), 11 890 Ft</figcaption>
     </figure>
-    <div class="wrap platter__text reveal">
+    <div class="wrap platter__text">
       <div>
         <h2>Wels, Zander, Karpfen</h2>
         <p>Paniert, vom Rost, im Bierteig oder als Paprikasch mit Topfenfleckerln. Zu zweit empfiehlt sich die Fischplatte.</p>
@@ -137,8 +137,7 @@
   </section>
 
   <section class="whole">
-    <div class="whole__art art" aria-hidden="true"></div>
-    <div class="wrap whole__inner reveal">
+    <div class="wrap whole__inner">
       <header>
         <h2>Ganze gebratene Fische</h2>
         <p>Nach Gewicht, Preis je 10 Gramm (dkg).</p>
@@ -153,22 +152,22 @@
   </section>
 
   <section class="classics wrap">
-    <div class="classics__text reveal">
-      <h2>Wenn es kein Fisch sein soll</h2>
-      <p>Auf der Karte stehen auch Gulasch, frisch zubereitete Fleischgerichte, Vegetarisches und Desserts.</p>
-      <ul class="plist">
-          <li><span class="plist__name">Gulaschsuppe</span><span class="plist__price">2990 Ft</span></li>
-          <li><span class="plist__name">Schafsgulasch mit Kartoffelnockerln und Schafskäse</span><span class="plist__price">4490 Ft</span></li>
-          <li><span class="plist__name">Schweinshaxe nach „Bäckersfrau-Art“</span><span class="plist__price">4690 Ft</span></li>
-          <li><span class="plist__name">Konfierte Entenkeule<small>Zwiebel-Kartoffelpüree, geschmorter Rotkohl</small></span><span class="plist__price">4990 Ft</span></li>
-          <li><span class="plist__name">Topfenknödel</span><span class="plist__price">3790 Ft</span></li>
-        </ul>
-      <a class="tlink" href="speisekarte.html">Ganze Speisekarte</a>
-    </div>
-    <figure class="classics__photo">
-      <div class="reveal-img"><img src="../img/kacsacomb-818.webp" srcset="../img/kacsacomb-480.webp 480w, ../img/kacsacomb-818.webp 818w" sizes="(min-width: 900px) 38vw, (max-width: 699px) 66vw, 100vw" width="818" height="780" alt="Konfierte Entenkeule mit Zwiebel-Kartoffelstampf und Rotkohl auf schwarzem Teller" loading="lazy" decoding="async"></div>
+    <figure>
+      <div class="reveal-img"><img src="../img/kacsacomb-818.webp" srcset="../img/kacsacomb-480.webp 480w, ../img/kacsacomb-818.webp 818w" sizes="(min-width: 900px) 34vw, (max-width: 699px) 66vw, 100vw" width="818" height="780" alt="Konfierte Entenkeule mit Zwiebel-Kartoffelstampf und Rotkohl auf schwarzem Teller" loading="lazy" decoding="async"></div>
       <figcaption>Konfierte Entenkeule, 4990 Ft</figcaption>
     </figure>
+    <div>
+      <h2>Wenn es kein Fisch sein soll</h2>
+      <p class="classics__lead">Auf der Karte stehen auch Gulasch, frisch zubereitete Fleischgerichte, Vegetarisches und Desserts.</p>
+      <ul class="classics__run">
+        <li>Gulaschsuppe&nbsp;<span>2990 Ft</span></li>
+        <li>Schafsgulasch mit Kartoffelnockerln und Schafskäse&nbsp;<span>4490 Ft</span></li>
+        <li>Schweinshaxe nach „Bäckersfrau-Art“&nbsp;<span>4690 Ft</span></li>
+        <li>Panierter Camembert mit Preiselbeeren&nbsp;<span>3990 Ft</span></li>
+        <li>Topfenknödel&nbsp;<span>3790 Ft</span></li>
+      </ul>
+      <a class="tlink" href="speisekarte.html">Ganze Speisekarte</a>
+    </div>
   </section>
 
   <section class="mindex" id="etlap">
@@ -187,56 +186,51 @@
       <div>
         <h3>Speisen</h3>
         <ul class="mindex__food">
-          <li><a href="speisekarte.html#eloetelek"><span>Vorspeisen</span><span class="mindex__n">5</span></a></li>
-          <li><a href="speisekarte.html#levesek"><span>Suppen</span><span class="mindex__n">15</span></a></li>
-          <li><a href="speisekarte.html#halbol"><span>Fischgerichte</span><span class="mindex__n">12</span></a></li>
-          <li><a href="speisekarte.html#egeszben"><span>Ganze Fische</span><span class="mindex__n">4</span></a></li>
-          <li><a href="speisekarte.html#konyhafonok"><span>Empfehlung des Küchenchefs</span><span class="mindex__n">8</span></a></li>
-          <li><a href="speisekarte.html#frissensultek"><span>Frisch zubereitete Gerichte</span><span class="mindex__n">14</span></a></li>
-          <li><a href="speisekarte.html#keszetelek"><span>Fertige Speisen</span><span class="mindex__n">4</span></a></li>
-          <li><a href="speisekarte.html#husmentes"><span>Vegetarische Gerichte</span><span class="mindex__n">3</span></a></li>
-          <li><a href="speisekarte.html#tesztak"><span>Mehlspeisen</span><span class="mindex__n">3</span></a></li>
-          <li><a href="speisekarte.html#salatak"><span>Salate, Dressings</span><span class="mindex__n">11</span></a></li>
-          <li><a href="speisekarte.html#koretek"><span>Beilagen</span><span class="mindex__n">8</span></a></li>
-          <li><a href="speisekarte.html#desszertek"><span>Desserts</span><span class="mindex__n">8</span></a></li>
+          <li><a href="speisekarte.html#eloetelek"><span>Vorspeisen</span><span class="mindex__n">2990–6690 Ft</span></a></li>
+          <li><a href="speisekarte.html#levesek"><span>Suppen</span><span class="mindex__n">1390–4390 Ft</span></a></li>
+          <li><a href="speisekarte.html#halbol"><span>Fischgerichte</span><span class="mindex__n">4290–11 890 Ft</span></a></li>
+          <li><a href="speisekarte.html#egeszben"><span>Ganze Fische</span><span class="mindex__n">80–180 Ft/dkg</span></a></li>
+          <li><a href="speisekarte.html#konyhafonok"><span>Empfehlung des Küchenchefs</span><span class="mindex__n">3990–16 490 Ft</span></a></li>
+          <li><a href="speisekarte.html#frissensultek"><span>Frisch zubereitete Gerichte</span><span class="mindex__n">3890–10 890 Ft</span></a></li>
+          <li><a href="speisekarte.html#keszetelek"><span>Fertige Speisen</span><span class="mindex__n">3690–4890 Ft</span></a></li>
+          <li><a href="speisekarte.html#husmentes"><span>Vegetarische Gerichte</span><span class="mindex__n">3450–3990 Ft</span></a></li>
+          <li><a href="speisekarte.html#tesztak"><span>Mehlspeisen</span><span class="mindex__n">2990 Ft</span></a></li>
+          <li><a href="speisekarte.html#salatak"><span>Salate, Dressings</span><span class="mindex__n">690–2590 Ft</span></a></li>
+          <li><a href="speisekarte.html#koretek"><span>Beilagen</span><span class="mindex__n">750 Ft</span></a></li>
+          <li><a href="speisekarte.html#desszertek"><span>Desserts</span><span class="mindex__n">1950–3790 Ft</span></a></li>
         </ul>
       </div>
       <div>
         <h3>Getränke</h3>
         <ul class="mindex__drinks">
-          <li><a href="speisekarte.html#ital-1"><span>Erfrischungsgetränke</span><span class="mindex__n">5</span></a></li>
-          <li><a href="speisekarte.html#ital-2"><span>Mineralwasser</span><span class="mindex__n">2</span></a></li>
-          <li><a href="speisekarte.html#ital-3"><span>Erfrischungsgetränke, Sirupe</span><span class="mindex__n">3</span></a></li>
-          <li><a href="speisekarte.html#ital-4"><span>Bier</span><span class="mindex__n">5</span></a></li>
-          <li><a href="speisekarte.html#ital-5"><span>Bier vom Fass</span><span class="mindex__n">3</span></a></li>
-          <li><a href="speisekarte.html#ital-6"><span>Kaffee, Tee</span><span class="mindex__n">4</span></a></li>
-          <li><a href="speisekarte.html#ital-7"><span>Flaschenweine</span><span class="mindex__n">4</span></a></li>
-          <li><a href="speisekarte.html#ital-8"><span>Gebrannte Spirituosen</span><span class="mindex__n">4</span></a></li>
-          <li><a href="speisekarte.html#ital-9"><span>Qualitäts-Spirituosen</span><span class="mindex__n">11</span></a></li>
-          <li><a href="speisekarte.html#ital-10"><span>Sekt, Aperitif</span><span class="mindex__n">5</span></a></li>
+          <li><a href="speisekarte.html#ital-1">Erfrischungsgetränke</a></li>
+          <li><a href="speisekarte.html#ital-2">Mineralwasser</a></li>
+          <li><a href="speisekarte.html#ital-3">Erfrischungsgetränke, Sirupe</a></li>
+          <li><a href="speisekarte.html#ital-4">Bier</a></li>
+          <li><a href="speisekarte.html#ital-5">Bier vom Fass</a></li>
+          <li><a href="speisekarte.html#ital-6">Kaffee, Tee</a></li>
+          <li><a href="speisekarte.html#ital-7">Flaschenweine</a></li>
+          <li><a href="speisekarte.html#ital-8">Gebrannte Spirituosen</a></li>
+          <li><a href="speisekarte.html#ital-9">Qualitäts-Spirituosen</a></li>
+          <li><a href="speisekarte.html#ital-10">Sekt, Aperitif</a></li>
         </ul>
       </div>
     </div>
   </section>
 
   <section class="house wrap" id="rolunk">
-    <h2>Das Haus</h2>
-    <p class="reveal">Unmittelbar am Ufer der lebendigen Theiß, bei Poroszló. Restaurant und Terrasse haben wir vor Kurzem renoviert. Herzlich willkommen in der Fehér Amúr Halászcsárda!</p>
-  </section>
-
-  <section class="terrace" id="terasz">
-    <div class="terrace__art art" aria-hidden="true"></div>
-    <div class="wrap reveal">
-      <div class="terrace__text">
-        <h2>Die Terrasse am Wasser</h2>
-        <p>Unsere Terrasse ist geschlossen und beheizbar, mit Fliegengittern geschützt und liegt unmittelbar am Ufer der Theiß. Hier sitzt man das ganze Jahr über.</p>
-        <dl>
-          <div><dt>Bootsverleih</dt><dd>Boote können gemietet werden.</dd></div>
-          <div><dt>Mit dem Rollstuhl</dt><dd>Das Restaurant ist barrierefrei zugänglich.</dd></div>
-          <div><dt>Mit kleinen Kindern</dt><dd>Kinderhochstühle sind vorhanden.</dd></div>
-          <div><dt>Gruppen</dt><dd>Für Gruppen über 20 Personen gibt es Ermäßigung.</dd></div>
-        </dl>
-      </div>
+    <div class="house__text">
+      <h2>Das Haus</h2>
+      <p>Unmittelbar am Ufer der lebendigen Theiß, bei Poroszló. Restaurant und Terrasse haben wir vor Kurzem renoviert. Herzlich willkommen in der Fehér Amúr Halászcsárda!</p>
+    </div>
+    <figure>
+      <div class="house__art art" role="img" aria-label="Fischer ziehen neben einem Boot ein Netz an Land; alter Stich"></div>
+      <figcaption>Stich aus unserer gedruckten Speisekarte</figcaption>
+    </figure>
+    <div class="house__terrace" id="terasz">
+      <h3>Die Terrasse am Wasser</h3>
+      <p>Unsere Terrasse ist geschlossen und beheizbar, mit Fliegengittern geschützt und liegt unmittelbar am Ufer der Theiß. Hier sitzt man das ganze Jahr über.</p>
+      <p>Auch Boote können Sie bei uns mieten. Das Restaurant ist barrierefrei zugänglich, Kinderhochstühle sind vorhanden, und Gruppen über 20 Personen erhalten eine Ermäßigung.</p>
     </div>
   </section>
 
@@ -294,18 +288,19 @@
           <p>3388 Poroszló<br>Külterület, Tisza híd</p>
           <p class="contact__links"><a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Feh%C3%A9r%20Am%C3%BAr%20Hal%C3%A1szcs%C3%A1rda%2C%203388%20Poroszl%C3%B3%2C%20K%C3%BClter%C3%BClet%20%E2%80%93%20Tisza%20h%C3%ADd" target="_blank" rel="noopener">Route planen</a><br>
             <a class="tlink" href="https://maps.google.com/?ftid=0x4740c531dcedf47f:0x9000632aba79d3b2" target="_blank" rel="noopener">Google Maps</a></p>
+          <div class="map-ask">
+            <button class="map__load tlink" type="button" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d43023.44008269768!2d20.75864684380102!3d47.626811510043574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4740c531dcedf47f%3A0x9000632aba79d3b2!2zRmVow6lyIEFtw7pyIEhhbMOhc3pjc8OhcmRh!5e0!3m2!1shu!2shu!4v1452337155335" data-map-title="Fehér Amúr Halászcsárda auf der Karte">Karte laden</button>
+            <p class="map__note">Die Karte wird von Google Maps bereitgestellt. Beim Laden kann Google Cookies auf Ihrem Gerät setzen.</p>
+          </div>
+        </div>
+        <div>
           <h3>Zweite Nummer</h3>
           <p><a class="tlink" href="tel:+36703384062" data-phone="+36 70 338 4062">+36 70 338 4062</a></p>
           <h3>E-Mail</h3>
           <p><a class="tlink" href="mailto:info@feheramur.hu">info@feheramur.hu</a><br>
             <a class="tlink" href="https://www.facebook.com/feher.amurhalaszcsarda" target="_blank" rel="noopener">Facebook</a></p>
         </div>
-        <div class="map">
-          <button class="map__load" type="button" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d43023.44008269768!2d20.75864684380102!3d47.626811510043574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4740c531dcedf47f%3A0x9000632aba79d3b2!2zRmVow6lyIEFtw7pyIEhhbMOhc3pjc8OhcmRh!5e0!3m2!1shu!2shu!4v1452337155335" data-map-title="Fehér Amúr Halászcsárda auf der Karte">
-            <span class="map__title">Karte laden</span>
-            <span class="map__note">Die Karte wird von Google Maps bereitgestellt. Beim Laden kann Google Cookies auf Ihrem Gerät setzen.</span>
-          </button>
-        </div>
+        <div class="map" hidden></div>
       </div>
     </div>
   </section>
@@ -356,7 +351,7 @@
   </div>
 </footer>
 <nav class="abar" aria-label="Schnellzugriff">
-  <a href="speisekarte.html">Karte</a>
+  <a href="speisekarte.html">Speisekarte</a>
   <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Feh%C3%A9r%20Am%C3%BAr%20Hal%C3%A1szcs%C3%A1rda%2C%203388%20Poroszl%C3%B3%2C%20K%C3%BClter%C3%BClet%20%E2%80%93%20Tisza%20h%C3%ADd" target="_blank" rel="noopener">Route</a>
   <a class="abar__call" href="tel:+36707722698" aria-label="Anrufen: +36 70 772 2698">Anrufen</a>
 </nav>
