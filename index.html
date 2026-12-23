@@ -24,6 +24,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="font/sorts-mill-goudy-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="font/source-sans-3-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/source-sans-3-400-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -40,7 +41,6 @@
       <a href="etlap.html">Étlap</a>
       <a href="#rolunk">A csárda</a>
       <a href="#terasz">Terasz</a>
-      <a href="#galeria">Galéria</a>
       <a href="#kapcsolat">Kapcsolat</a>
     </nav>
     <div class="header__end">
@@ -60,7 +60,6 @@
     <li><a href="etlap.html">Étlap</a></li>
     <li><a href="#rolunk">A csárda</a></li>
     <li><a href="#terasz">Terasz</a></li>
-    <li><a href="#galeria">Galéria</a></li>
     <li><a href="#kapcsolat">Kapcsolat</a></li>
   </ul>
   <div class="mobile-menu__foot">
@@ -97,11 +96,10 @@
     </div>
   </section>
 
-  <section class="feature feature--soup wrap" id="specialitasok">
-    <figure class="feature__photo reveal-img"><img src="img/bogracs-960.webp" srcset="img/bogracs-480.webp 480w, img/bogracs-960.webp 960w" sizes="(min-width: 900px) 56vw, (max-width: 699px) 66vw, 100vw" width="960" height="700" alt="Halászlé készül nagy üstben, a tetején fakanállal" loading="lazy" decoding="async"></figure>
-    <div class="feature__text">
+  <section class="fishes wrap" id="specialitasok">
+    <div>
       <h2>Halászlé</h2>
-      <p>Pontyból, harcsából vagy vegyesen. Korhely módra tejföllel, mustárral és citrommal készül.</p>
+      <p class="lead">Pontyból, harcsából vagy vegyesen. Korhely módra tejföllel, mustárral és citrommal készül.</p>
       <ul class="plist">
           <li><span class="plist__name">Ponty halászlé</span><span class="plist__price">3990 Ft</span></li>
           <li><span class="plist__name">Harcsa halászlé<small>szürkeharcsa</small></span><span class="plist__price">4390 Ft</span></li>
@@ -111,28 +109,17 @@
         </ul>
       <a class="tlink" href="etlap.html#levesek">Mind a 15 leves</a>
     </div>
-  </section>
-
-  <section class="platter">
-    <figure class="platter__photo">
-      <div class="reveal-img"><img src="img/haltal-1100.webp" srcset="img/haltal-640.webp 640w, img/haltal-1100.webp 1100w, img/haltal-1600.webp 1600w, img/haltal-1880.webp 1880w" sizes="(min-width: 1500px) 1320px, (max-width: 699px) 66vw, 100vw" width="1880" height="1020" alt="Haltál rántott és roston sült halakkal, hasábburgonyával és rizzsel, lilahagymával" loading="lazy" decoding="async"></div>
-      <figcaption class="wrap">Haltál vegyes körettel (2 személyes), 11 890 Ft</figcaption>
-    </figure>
-    <div class="wrap platter__text">
-      <div>
-        <h2>Harcsa, süllő, ponty</h2>
-        <p>Rántva, roston, sörtésztás bundában, vagy paprikásnak, túrós csuszával. Ha ketten jönnek, kérjenek haltálat.</p>
-      </div>
-      <div>
-        <ul class="plist">
+    <div>
+      <h2>Harcsa, süllő, ponty</h2>
+      <p class="lead">Rántva, roston, sörtésztás bundában, vagy paprikásnak, túrós csuszával. Ha ketten jönnek, kérjenek haltálat.</p>
+      <ul class="plist">
           <li><span class="plist__name">Harcsapaprikás túróscsuszával</span><span class="plist__price">5290 Ft</span></li>
           <li><span class="plist__name">Bakonyi harcsafilé galuskával</span><span class="plist__price">5490 Ft</span></li>
           <li><span class="plist__name">Süllőfilé Orly módra vegyes körettel<small>sörtésztás bundában</small></span><span class="plist__price">5490 Ft</span></li>
           <li><span class="plist__name">Süllőfilé roston rizi-bizivel</span><span class="plist__price">5490 Ft</span></li>
           <li><span class="plist__name">Rántott ponty hasábburgonyával</span><span class="plist__price">4290 Ft</span></li>
         </ul>
-        <a class="tlink" href="etlap.html#halbol">Mind a 12 halétel</a>
-      </div>
+      <a class="tlink" href="etlap.html#halbol">Mind a 12 halétel</a>
     </div>
   </section>
 
@@ -140,14 +127,14 @@
     <div class="wrap whole__inner">
       <header>
         <h2>Egészben sült halak</h2>
-        <p>Súly szerint, dekánként számolva.</p>
+        <p class="lead">Súly szerint, dekánként számolva.</p>
       </header>
-      <ul>
-        <li><span class="whole__fish">Süllő</span><span class="whole__price">160 Ft/dkg</span></li>
-        <li><span class="whole__fish">Kecsege</span><span class="whole__price">180 Ft/dkg</span></li>
-        <li><span class="whole__fish">Hekk</span><span class="whole__price">90 Ft/dkg</span></li>
-        <li><span class="whole__fish">Keszeg</span><span class="whole__price">80 Ft/dkg</span></li>
-      </ul>
+      <ul class="plist">
+          <li><span class="plist__name">Süllő</span><span class="plist__price">160 Ft/dkg</span></li>
+          <li><span class="plist__name">Kecsege</span><span class="plist__price">180 Ft/dkg</span></li>
+          <li><span class="plist__name">Hekk</span><span class="plist__price">90 Ft/dkg</span></li>
+          <li><span class="plist__name">Keszeg</span><span class="plist__price">80 Ft/dkg</span></li>
+        </ul>
     </div>
   </section>
 
@@ -158,7 +145,7 @@
     </figure>
     <div>
       <h2>És ha nem halat enne</h2>
-      <p class="classics__lead">Pörköltek, frissensültek, húsmentes fogások és desszertek is vannak az étlapon.</p>
+      <p class="lead">Pörköltek, frissensültek, húsmentes fogások és desszertek is vannak az étlapon.</p>
       <ul class="plist">
           <li><span class="plist__name">Gulyásleves</span><span class="plist__price">2990 Ft</span></li>
           <li><span class="plist__name">Birkapörkölt juhtúrós sztrapacskával</span><span class="plist__price">4490 Ft</span></li>
@@ -234,29 +221,7 @@
     </div>
   </section>
 
-  <section class="gallery wrap" id="galeria">
-    <h2>Az asztalról</h2>
-    <div class="gallery__grid">
-      <figure class="gallery__item gallery__item--wide">
-        <button type="button" data-full="img/csardatal-1200.webp" aria-label="Kép nagyítása: Csárdatál (2 személyes) vegyes körettel, 11 890 Ft">
-          <span class="reveal-img"><img src="img/csardatal-1200.webp" srcset="img/csardatal-640.webp 640w, img/csardatal-1200.webp 1200w" sizes="(min-width: 700px) 50vw, (max-width: 699px) 66vw, 100vw" width="1200" height="721" alt="" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption>Csárdatál (2 személyes) vegyes körettel, 11 890 Ft</figcaption>
-      </figure>
-      <figure class="gallery__item gallery__item--std">
-        <button type="button" data-full="img/belszin-900.webp" aria-label="Kép nagyítása: Bélszín steak zöldbors mártással, burgonyapürével, 10 890 Ft">
-          <span class="reveal-img"><img src="img/belszin-900.webp" srcset="img/belszin-480.webp 480w, img/belszin-900.webp 900w" sizes="(min-width: 700px) 45vw, 40vw" width="900" height="675" alt="" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption>Bélszín steak zöldbors mártással, burgonyapürével, 10 890 Ft</figcaption>
-      </figure>
-      <figure class="gallery__item gallery__item--std">
-        <button type="button" data-full="img/brownie-900.webp" aria-label="Kép nagyítása: Brownie, 2990 Ft">
-          <span class="reveal-img"><img src="img/brownie-900.webp" srcset="img/brownie-480.webp 480w, img/brownie-900.webp 900w" sizes="(min-width: 700px) 45vw, 40vw" width="900" height="769" alt="" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption>Brownie, 2990 Ft</figcaption>
-      </figure>
-    </div>
-  </section>
+  
 
   <section class="contact" id="kapcsolat">
     <div class="wrap">
@@ -306,14 +271,8 @@
   </section>
 
 </main>
-<div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Nagyított kép">
-  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
-  <p class="lightbox__cap"></p>
-  <button class="lightbox__prev" type="button" aria-label="Előző kép">‹</button>
-  <button class="lightbox__next" type="button" aria-label="Következő kép">›</button>
-  <button class="lightbox__close" type="button" aria-label="Bezárás">×</button>
-</div>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Fehér Amúr Halászcsárda","description":"Éttermünk közvetlenül az élő Tisza partjánál található. Halkülönlegességeink mellett további 130 féle étel közül választhat.","url":"https://tamasgaborvarga.github.io/feheramur-i71hp75e/index.html","inLanguage":"hu","image":["https://tamasgaborvarga.github.io/feheramur-i71hp75e/img/halaszle-1200.webp","https://tamasgaborvarga.github.io/feheramur-i71hp75e/img/haltal-1600.webp"],"address":{"@type":"PostalAddress","streetAddress":"Külterület, Tisza híd","postalCode":"3388","addressLocality":"Poroszló","addressCountry":"HU"},"telephone":["+36707722698","+36703384062"],"email":"info@feheramur.hu","sameAs":["https://www.facebook.com/feher.amurhalaszcsarda"],"hasMenu":"https://tamasgaborvarga.github.io/feheramur-i71hp75e/etlap.html","servesCuisine":["Halételek","Magyar"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"11:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"11:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday"],"opens":"11:00","closes":"20:00"}],"specialOpeningHoursSpecification":[{"@type":"OpeningHoursSpecification","validFrom":"2026-12-24","validThrough":"2026-12-24","opens":"10:00","closes":"16:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-25","validThrough":"2026-12-25","opens":"00:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-26","validThrough":"2026-12-30","opens":"11:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-31","validThrough":"2026-12-31","opens":"11:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","validFrom":"2027-01-01","validThrough":"2027-01-01","opens":"00:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","validFrom":"2027-01-02","validThrough":"2027-01-02","opens":"11:00","closes":"20:00"}],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Akadálymentes megközelítés","value":true},{"@type":"LocationFeatureSpecification","name":"Bébietetőszék","value":true},{"@type":"LocationFeatureSpecification","name":"Terasz","value":true}]}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Fehér Amúr Halászcsárda","description":"Éttermünk közvetlenül az élő Tisza partjánál található. Halkülönlegességeink mellett további 130 féle étel közül választhat.","url":"https://tamasgaborvarga.github.io/feheramur-i71hp75e/index.html","inLanguage":"hu","image":["https://tamasgaborvarga.github.io/feheramur-i71hp75e/img/halaszle-1200.webp","https://tamasgaborvarga.github.io/feheramur-i71hp75e/img/kacsacomb-818.webp"],"address":{"@type":"PostalAddress","streetAddress":"Külterület, Tisza híd","postalCode":"3388","addressLocality":"Poroszló","addressCountry":"HU"},"telephone":["+36707722698","+36703384062"],"email":"info@feheramur.hu","sameAs":["https://www.facebook.com/feher.amurhalaszcsarda"],"hasMenu":"https://tamasgaborvarga.github.io/feheramur-i71hp75e/etlap.html","servesCuisine":["Halételek","Magyar"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"11:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"11:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday"],"opens":"11:00","closes":"20:00"}],"specialOpeningHoursSpecification":[{"@type":"OpeningHoursSpecification","validFrom":"2026-12-24","validThrough":"2026-12-24","opens":"10:00","closes":"16:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-25","validThrough":"2026-12-25","opens":"00:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-26","validThrough":"2026-12-30","opens":"11:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-31","validThrough":"2026-12-31","opens":"11:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","validFrom":"2027-01-01","validThrough":"2027-01-01","opens":"00:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","validFrom":"2027-01-02","validThrough":"2027-01-02","opens":"11:00","closes":"20:00"}],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Akadálymentes megközelítés","value":true},{"@type":"LocationFeatureSpecification","name":"Bébietetőszék","value":true},{"@type":"LocationFeatureSpecification","name":"Terasz","value":true}]}</script>
 
 <footer class="site-footer">
   <div class="wrap footer__top">
@@ -328,7 +287,6 @@
         <li><a href="etlap.html">Étlap</a></li>
         <li><a href="#rolunk">A csárda</a></li>
         <li><a href="#terasz">Terasz</a></li>
-        <li><a href="#galeria">Galéria</a></li>
         <li><a href="#kapcsolat">Kapcsolat</a></li>
       </ul>
     </nav>
