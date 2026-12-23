@@ -129,6 +129,18 @@ b[(at + (e.shiftKey ? -1 : 1) + b.length) % b.length].focus();
 }
 });
 }
+if (window.ResizeObserver) {
+var fit = new ResizeObserver(function (entries) {
+var tight = entries.map(function (e) {
+var r = document.createRange();
+r.selectNodeContents(e.target);
+var rects = r.getClientRects();
+return rects.length > 0 && e.target.getBoundingClientRect().right - rects[rects.length - 1].right < 38;
+});
+entries.forEach(function (e, i) { e.target.classList.toggle("is-tight", tight[i]); });
+});
+document.querySelectorAll(".leader").forEach(function (el) { fit.observe(el); });
+}
 var catToggles = document.querySelectorAll(".menu-cat__toggle");
 var isNarrow = function () { return window.matchMedia("(max-width: 899px)").matches; };
 if (catToggles.length) {
